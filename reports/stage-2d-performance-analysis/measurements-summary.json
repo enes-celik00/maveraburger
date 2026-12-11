@@ -1,0 +1,1445 @@
+{
+  "generatedAt": "2026-12-10T11:39:20.478Z",
+  "environment": {
+    "chromeVersion": "HeadlessChrome/158.0.0.0",
+    "historicalLighthouseVersion": "13.7.0",
+    "liveTraceEngine": "Chrome DevTools TraceEngine (chrome-devtools-mcp 1.12.0) + CDP 4x CPU & Slow 4G (1638.4 kbps / 150 ms RTT)",
+    "server": "Next.js 16.5.0 production build (next start)"
+  },
+  "historicalLighthouse": {
+    "stage1": {
+      "home-desktop": {
+        "runs": [
+          {
+            "run": 1,
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 303,
+            "lcpMs": 474,
+            "siMs": 731,
+            "tbtMs": 0,
+            "cls": 0,
+            "maxFidMs": 42,
+            "totalBytesKB": 4073,
+            "requestsCount": 30,
+            "lcpElement": null,
+            "failingA11y": [],
+            "failingBp": [],
+            "failingSeo": [],
+            "topOpportunities": [
+              {
+                "id": "unused-javascript",
+                "title": "Reduce unused JavaScript",
+                "savingsMs": 0,
+                "savingsKB": 55
+              }
+            ]
+          },
+          {
+            "run": 2,
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 293,
+            "lcpMs": 459,
+            "siMs": 725,
+            "tbtMs": 0,
+            "cls": 0,
+            "maxFidMs": 48,
+            "totalBytesKB": 4073,
+            "requestsCount": 30,
+            "lcpElement": null,
+            "failingA11y": [],
+            "failingBp": [],
+            "failingSeo": [],
+            "topOpportunities": [
+              {
+                "id": "unused-javascript",
+                "title": "Reduce unused JavaScript",
+                "savingsMs": 0,
+                "savingsKB": 55
+              }
+            ]
+          },
+          {
+            "run": 3,
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 290,
+            "lcpMs": 455,
+            "siMs": 743,
+            "tbtMs": 0,
+            "cls": 0,
+            "maxFidMs": 45,
+            "totalBytesKB": 4073,
+            "requestsCount": 30,
+            "lcpElement": null,
+            "failingA11y": [],
+            "failingBp": [],
+            "failingSeo": [],
+            "topOpportunities": [
+              {
+                "id": "unused-javascript",
+                "title": "Reduce unused JavaScript",
+                "savingsMs": 0,
+                "savingsKB": 55
+              }
+            ]
+          }
+        ],
+        "median": {
+          "medianRunIndex": 2,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 293,
+          "lcpMs": 459,
+          "siMs": 731,
+          "tbtMs": 0,
+          "cls": 0,
+          "maxFidMs": 45,
+          "totalBytesKB": 4073,
+          "requestsCount": 30,
+          "lcpElement": null,
+          "failingA11y": [],
+          "failingBp": [],
+          "failingSeo": [],
+          "topOpportunities": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "savingsMs": 0,
+              "savingsKB": 55
+            }
+          ]
+        }
+      },
+      "home-mobile": {
+        "runs": [
+          {
+            "run": 1,
+            "perf": 91,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1064,
+            "lcpMs": 1971,
+            "siMs": 2660,
+            "tbtMs": 344,
+            "cls": 0,
+            "maxFidMs": 187,
+            "totalBytesKB": 4088,
+            "requestsCount": 30,
+            "lcpElement": null,
+            "failingA11y": [],
+            "failingBp": [],
+            "failingSeo": [],
+            "topOpportunities": [
+              {
+                "id": "unused-javascript",
+                "title": "Reduce unused JavaScript",
+                "savingsMs": 0,
+                "savingsKB": 55
+              }
+            ]
+          },
+          {
+            "run": 2,
+            "perf": 96,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1059,
+            "lcpMs": 1964,
+            "siMs": 2618,
+            "tbtMs": 187,
+            "cls": 0,
+            "maxFidMs": 167,
+            "totalBytesKB": 4088,
+            "requestsCount": 30,
+            "lcpElement": null,
+            "failingA11y": [],
+            "failingBp": [],
+            "failingSeo": [],
+            "topOpportunities": [
+              {
+                "id": "unused-javascript",
+                "title": "Reduce unused JavaScript",
+                "savingsMs": 0,
+                "savingsKB": 55
+              }
+            ]
+          },
+          {
+            "run": 3,
+            "perf": 98,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1058,
+            "lcpMs": 1962,
+            "siMs": 2525,
+            "tbtMs": 113,
+            "cls": 0,
+            "maxFidMs": 169,
+            "totalBytesKB": 4088,
+            "requestsCount": 30,
+            "lcpElement": null,
+            "failingA11y": [],
+            "failingBp": [],
+            "failingSeo": [],
+            "topOpportunities": [
+              {
+                "id": "unused-javascript",
+                "title": "Reduce unused JavaScript",
+                "savingsMs": 0,
+                "savingsKB": 55
+              }
+            ]
+          }
+        ],
+        "median": {
+          "medianRunIndex": 2,
+          "perf": 96,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1059,
+          "lcpMs": 1964,
+          "siMs": 2618,
+          "tbtMs": 187,
+          "cls": 0,
+          "maxFidMs": 169,
+          "totalBytesKB": 4088,
+          "requestsCount": 30,
+          "lcpElement": null,
+          "failingA11y": [],
+          "failingBp": [],
+          "failingSeo": [],
+          "topOpportunities": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "savingsMs": 0,
+              "savingsKB": 55
+            }
+          ]
+        }
+      },
+      "menu-desktop": {
+        "runs": [
+          {
+            "run": 1,
+            "perf": 100,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 251,
+            "lcpMs": 757,
+            "siMs": 251,
+            "tbtMs": 0,
+            "cls": 0,
+            "maxFidMs": 37,
+            "totalBytesKB": 491,
+            "requestsCount": 27,
+            "lcpElement": null,
+            "failingA11y": [
+              "color-contrast: Background and foreground colors do not have a sufficient contrast ratio."
+            ],
+            "failingBp": [],
+            "failingSeo": [],
+            "topOpportunities": [
+              {
+                "id": "unused-javascript",
+                "title": "Reduce unused JavaScript",
+                "savingsMs": 40,
+                "savingsKB": 77
+              }
+            ]
+          },
+          {
+            "run": 2,
+            "perf": 100,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 251,
+            "lcpMs": 752,
+            "siMs": 251,
+            "tbtMs": 0,
+            "cls": 0,
+            "maxFidMs": 33,
+            "totalBytesKB": 491,
+            "requestsCount": 27,
+            "lcpElement": null,
+            "failingA11y": [
+              "color-contrast: Background and foreground colors do not have a sufficient contrast ratio."
+            ],
+            "failingBp": [],
+            "failingSeo": [],
+            "topOpportunities": [
+              {
+                "id": "unused-javascript",
+                "title": "Reduce unused JavaScript",
+                "savingsMs": 40,
+                "savingsKB": 77
+              }
+            ]
+          },
+          {
+            "run": 3,
+            "perf": 100,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 247,
+            "lcpMs": 756,
+            "siMs": 247,
+            "tbtMs": 0,
+            "cls": 0,
+            "maxFidMs": 30,
+            "totalBytesKB": 491,
+            "requestsCount": 27,
+            "lcpElement": null,
+            "failingA11y": [
+              "color-contrast: Background and foreground colors do not have a sufficient contrast ratio."
+            ],
+            "failingBp": [],
+            "failingSeo": [],
+            "topOpportunities": [
+              {
+                "id": "unused-javascript",
+                "title": "Reduce unused JavaScript",
+                "savingsMs": 50,
+                "savingsKB": 77
+              }
+            ]
+          }
+        ],
+        "median": {
+          "medianRunIndex": 3,
+          "perf": 100,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 251,
+          "lcpMs": 756,
+          "siMs": 251,
+          "tbtMs": 0,
+          "cls": 0,
+          "maxFidMs": 33,
+          "totalBytesKB": 491,
+          "requestsCount": 27,
+          "lcpElement": null,
+          "failingA11y": [
+            "color-contrast: Background and foreground colors do not have a sufficient contrast ratio."
+          ],
+          "failingBp": [],
+          "failingSeo": [],
+          "topOpportunities": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "savingsMs": 50,
+              "savingsKB": 77
+            }
+          ]
+        }
+      },
+      "menu-mobile": {
+        "runs": [
+          {
+            "run": 1,
+            "perf": 88,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 909,
+            "lcpMs": 3682,
+            "siMs": 909,
+            "tbtMs": 155,
+            "cls": 0,
+            "maxFidMs": 216,
+            "totalBytesKB": 491,
+            "requestsCount": 27,
+            "lcpElement": null,
+            "failingA11y": [
+              "color-contrast: Background and foreground colors do not have a sufficient contrast ratio."
+            ],
+            "failingBp": [],
+            "failingSeo": [],
+            "topOpportunities": [
+              {
+                "id": "unused-javascript",
+                "title": "Reduce unused JavaScript",
+                "savingsMs": 300,
+                "savingsKB": 77
+              }
+            ]
+          },
+          {
+            "run": 2,
+            "perf": 88,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 909,
+            "lcpMs": 3832,
+            "siMs": 909,
+            "tbtMs": 103,
+            "cls": 0,
+            "maxFidMs": 139,
+            "totalBytesKB": 491,
+            "requestsCount": 27,
+            "lcpElement": null,
+            "failingA11y": [
+              "color-contrast: Background and foreground colors do not have a sufficient contrast ratio."
+            ],
+            "failingBp": [],
+            "failingSeo": [],
+            "topOpportunities": [
+              {
+                "id": "unused-javascript",
+                "title": "Reduce unused JavaScript",
+                "savingsMs": 310,
+                "savingsKB": 77
+              }
+            ]
+          },
+          {
+            "run": 3,
+            "perf": 88,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 907,
+            "lcpMs": 3860,
+            "siMs": 907,
+            "tbtMs": 32,
+            "cls": 0,
+            "maxFidMs": 113,
+            "totalBytesKB": 491,
+            "requestsCount": 27,
+            "lcpElement": null,
+            "failingA11y": [
+              "color-contrast: Background and foreground colors do not have a sufficient contrast ratio."
+            ],
+            "failingBp": [],
+            "failingSeo": [],
+            "topOpportunities": [
+              {
+                "id": "unused-javascript",
+                "title": "Reduce unused JavaScript",
+                "savingsMs": 340,
+                "savingsKB": 77
+              }
+            ]
+          }
+        ],
+        "median": {
+          "medianRunIndex": 2,
+          "perf": 88,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 909,
+          "lcpMs": 3832,
+          "siMs": 909,
+          "tbtMs": 103,
+          "cls": 0,
+          "maxFidMs": 139,
+          "totalBytesKB": 491,
+          "requestsCount": 27,
+          "lcpElement": null,
+          "failingA11y": [
+            "color-contrast: Background and foreground colors do not have a sufficient contrast ratio."
+          ],
+          "failingBp": [],
+          "failingSeo": [],
+          "topOpportunities": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "savingsMs": 310,
+              "savingsKB": 77
+            }
+          ]
+        }
+      }
+    },
+    "stage2cBefore": {
+      "home-desktop": {
+        "runs": [
+          {
+            "run": 1,
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 305,
+            "lcpMs": 623,
+            "tbtMs": 8,
+            "cls": 0,
+            "totalBytesKB": 4074,
+            "requestsCount": 30,
+            "jsTransferKB": 236
+          },
+          {
+            "run": 2,
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 297,
+            "lcpMs": 466,
+            "tbtMs": 0,
+            "cls": 0,
+            "totalBytesKB": 4074,
+            "requestsCount": 30,
+            "jsTransferKB": 236
+          },
+          {
+            "run": 3,
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 292,
+            "lcpMs": 458,
+            "tbtMs": 2,
+            "cls": 0,
+            "totalBytesKB": 4074,
+            "requestsCount": 30,
+            "jsTransferKB": 236
+          }
+        ],
+        "median": {
+          "medianRunIndex": 2,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 297,
+          "lcpMs": 466,
+          "tbtMs": 2,
+          "cls": 0,
+          "totalBytesKB": 4074,
+          "requestsCount": 30,
+          "jsTransferKB": 236
+        }
+      },
+      "home-mobile": {
+        "runs": [
+          {
+            "run": 1,
+            "perf": 85,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1060,
+            "lcpMs": 1965,
+            "tbtMs": 561,
+            "cls": 0,
+            "totalBytesKB": 4089,
+            "requestsCount": 30,
+            "jsTransferKB": 236
+          },
+          {
+            "run": 2,
+            "perf": 81,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1062,
+            "lcpMs": 1968,
+            "tbtMs": 713,
+            "cls": 0,
+            "totalBytesKB": 4089,
+            "requestsCount": 30,
+            "jsTransferKB": 236
+          },
+          {
+            "run": 3,
+            "perf": 90,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1062,
+            "lcpMs": 1968,
+            "tbtMs": 368,
+            "cls": 0,
+            "totalBytesKB": 4089,
+            "requestsCount": 30,
+            "jsTransferKB": 236
+          }
+        ],
+        "median": {
+          "medianRunIndex": 1,
+          "perf": 85,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1062,
+          "lcpMs": 1968,
+          "tbtMs": 561,
+          "cls": 0,
+          "totalBytesKB": 4089,
+          "requestsCount": 30,
+          "jsTransferKB": 236
+        }
+      },
+      "menu-desktop": {
+        "runs": [
+          {
+            "run": 1,
+            "perf": 100,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 251,
+            "lcpMs": 755,
+            "tbtMs": 0,
+            "cls": 0,
+            "totalBytesKB": 492,
+            "requestsCount": 27,
+            "jsTransferKB": 236
+          },
+          {
+            "run": 2,
+            "perf": 100,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 253,
+            "lcpMs": 756,
+            "tbtMs": 0,
+            "cls": 0,
+            "totalBytesKB": 492,
+            "requestsCount": 27,
+            "jsTransferKB": 236
+          },
+          {
+            "run": 3,
+            "perf": 100,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 250,
+            "lcpMs": 749,
+            "tbtMs": 0,
+            "cls": 0,
+            "totalBytesKB": 492,
+            "requestsCount": 27,
+            "jsTransferKB": 236
+          }
+        ],
+        "median": {
+          "medianRunIndex": 1,
+          "perf": 100,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 251,
+          "lcpMs": 755,
+          "tbtMs": 0,
+          "cls": 0,
+          "totalBytesKB": 492,
+          "requestsCount": 27,
+          "jsTransferKB": 236
+        }
+      },
+      "menu-mobile": {
+        "runs": [
+          {
+            "run": 1,
+            "perf": 90,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 908,
+            "lcpMs": 3595,
+            "tbtMs": 94,
+            "cls": 0,
+            "totalBytesKB": 492,
+            "requestsCount": 27,
+            "jsTransferKB": 236
+          },
+          {
+            "run": 2,
+            "perf": 87,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 908,
+            "lcpMs": 3821,
+            "tbtMs": 141,
+            "cls": 0,
+            "totalBytesKB": 492,
+            "requestsCount": 27,
+            "jsTransferKB": 236
+          },
+          {
+            "run": 3,
+            "perf": 88,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 908,
+            "lcpMs": 3820,
+            "tbtMs": 95,
+            "cls": 0,
+            "totalBytesKB": 492,
+            "requestsCount": 27,
+            "jsTransferKB": 236
+          }
+        ],
+        "median": {
+          "medianRunIndex": 3,
+          "perf": 88,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 908,
+          "lcpMs": 3820,
+          "tbtMs": 95,
+          "cls": 0,
+          "totalBytesKB": 492,
+          "requestsCount": 27,
+          "jsTransferKB": 236
+        }
+      }
+    },
+    "stage2cAfter": {
+      "home-desktop": {
+        "runs": [
+          {
+            "run": 1,
+            "perf": 99,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 302,
+            "lcpMs": 877,
+            "tbtMs": 0,
+            "cls": 0,
+            "totalBytesKB": 4073,
+            "requestsCount": 30,
+            "jsTransferKB": 236
+          },
+          {
+            "run": 2,
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 292,
+            "lcpMs": 458,
+            "tbtMs": 0,
+            "cls": 0,
+            "totalBytesKB": 4073,
+            "requestsCount": 30,
+            "jsTransferKB": 236
+          },
+          {
+            "run": 3,
+            "perf": 99,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 288,
+            "lcpMs": 837,
+            "tbtMs": 0,
+            "cls": 0,
+            "totalBytesKB": 4073,
+            "requestsCount": 30,
+            "jsTransferKB": 236
+          }
+        ],
+        "median": {
+          "medianRunIndex": 3,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 292,
+          "lcpMs": 837,
+          "tbtMs": 0,
+          "cls": 0,
+          "totalBytesKB": 4073,
+          "requestsCount": 30,
+          "jsTransferKB": 236
+        }
+      },
+      "home-mobile": {
+        "runs": [
+          {
+            "run": 1,
+            "perf": 83,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1061,
+            "lcpMs": 4134,
+            "tbtMs": 209,
+            "cls": 0,
+            "totalBytesKB": 4088,
+            "requestsCount": 30,
+            "jsTransferKB": 236
+          },
+          {
+            "run": 2,
+            "perf": 93,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1060,
+            "lcpMs": 1965,
+            "tbtMs": 286,
+            "cls": 0,
+            "totalBytesKB": 4088,
+            "requestsCount": 30,
+            "jsTransferKB": 236
+          },
+          {
+            "run": 3,
+            "perf": 78,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 1059,
+            "lcpMs": 4131,
+            "tbtMs": 360,
+            "cls": 0,
+            "totalBytesKB": 4088,
+            "requestsCount": 30,
+            "jsTransferKB": 236
+          }
+        ],
+        "median": {
+          "medianRunIndex": 1,
+          "perf": 83,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1060,
+          "lcpMs": 4131,
+          "tbtMs": 286,
+          "cls": 0,
+          "totalBytesKB": 4088,
+          "requestsCount": 30,
+          "jsTransferKB": 236
+        }
+      },
+      "menu-desktop": {
+        "runs": [
+          {
+            "run": 1,
+            "perf": 100,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 247,
+            "lcpMs": 746,
+            "tbtMs": 0,
+            "cls": 0,
+            "totalBytesKB": 491,
+            "requestsCount": 27,
+            "jsTransferKB": 236
+          },
+          {
+            "run": 2,
+            "perf": 100,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 250,
+            "lcpMs": 750,
+            "tbtMs": 0,
+            "cls": 0,
+            "totalBytesKB": 491,
+            "requestsCount": 27,
+            "jsTransferKB": 236
+          },
+          {
+            "run": 3,
+            "perf": 100,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 247,
+            "lcpMs": 746,
+            "tbtMs": 0,
+            "cls": 0,
+            "totalBytesKB": 491,
+            "requestsCount": 27,
+            "jsTransferKB": 236
+          }
+        ],
+        "median": {
+          "medianRunIndex": 1,
+          "perf": 100,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 247,
+          "lcpMs": 746,
+          "tbtMs": 0,
+          "cls": 0,
+          "totalBytesKB": 491,
+          "requestsCount": 27,
+          "jsTransferKB": 236
+        }
+      },
+      "menu-mobile": {
+        "runs": [
+          {
+            "run": 1,
+            "perf": 88,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 907,
+            "lcpMs": 3868,
+            "tbtMs": 36,
+            "cls": 0,
+            "totalBytesKB": 491,
+            "requestsCount": 27,
+            "jsTransferKB": 236
+          },
+          {
+            "run": 2,
+            "perf": 88,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 907,
+            "lcpMs": 3857,
+            "tbtMs": 28,
+            "cls": 0,
+            "totalBytesKB": 491,
+            "requestsCount": 27,
+            "jsTransferKB": 236
+          },
+          {
+            "run": 3,
+            "perf": 88,
+            "a11y": 96,
+            "bp": 100,
+            "seo": 100,
+            "fcpMs": 907,
+            "lcpMs": 3860,
+            "tbtMs": 37,
+            "cls": 0,
+            "totalBytesKB": 491,
+            "requestsCount": 27,
+            "jsTransferKB": 236
+          }
+        ],
+        "median": {
+          "medianRunIndex": 3,
+          "perf": 88,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 907,
+          "lcpMs": 3860,
+          "tbtMs": 36,
+          "cls": 0,
+          "totalBytesKB": 491,
+          "requestsCount": 27,
+          "jsTransferKB": 236
+        }
+      }
+    }
+  },
+  "liveMobile5Runs": {
+    "home": {
+      "lcpMs": {
+        "values": [
+          3864,
+          3248,
+          2696,
+          2980,
+          2676
+        ],
+        "min": 2676,
+        "median": 2980,
+        "max": 3864
+      },
+      "fcpMs": {
+        "values": [
+          3853.9,
+          3148.9,
+          2693.2,
+          2976.2,
+          2617.9
+        ],
+        "min": 2617.9,
+        "median": 2976.2,
+        "max": 3853.9
+      },
+      "tbtTraceMs": {
+        "values": [
+          2405.3,
+          2387.7,
+          2228.5,
+          1954.3,
+          1789
+        ],
+        "min": 1789,
+        "median": 2228.5,
+        "max": 2405.3
+      },
+      "longTasksCount": {
+        "values": [
+          10,
+          8,
+          10,
+          9,
+          8
+        ],
+        "min": 8,
+        "median": 9,
+        "max": 10
+      },
+      "rafCount": {
+        "values": [
+          226,
+          264,
+          316,
+          306,
+          240
+        ],
+        "min": 226,
+        "median": 264,
+        "max": 316
+      },
+      "gpuTaskTotalMs": {
+        "values": [
+          10214.8,
+          9345.4,
+          8661.7,
+          9113.3,
+          8543.2
+        ],
+        "min": 8543.2,
+        "median": 9113.3,
+        "max": 10214.8
+      },
+      "layoutMs": {
+        "values": [
+          1281.8,
+          1308.2,
+          1320.6,
+          1203.7,
+          938.2
+        ],
+        "min": 938.2,
+        "median": 1281.8,
+        "max": 1320.6
+      },
+      "paintMs": {
+        "values": [
+          526.1,
+          547.5,
+          555.8,
+          563.5,
+          481.5
+        ],
+        "min": 481.5,
+        "median": 547.5,
+        "max": 563.5
+      },
+      "lcpElements": [
+        {
+          "run": 1,
+          "history": [
+            {
+              "startTime": 3856,
+              "renderTime": 3856,
+              "loadTime": 1655.4,
+              "size": 25565,
+              "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1",
+              "tag": "SECTION",
+              "id": "",
+              "cls": "relative flex min-h-[calc(100svh-var(--header-height))] w-full flex-col justify-"
+            },
+            {
+              "startTime": 3864,
+              "renderTime": 3864,
+              "loadTime": 3208.2,
+              "size": 120460,
+              "url": "http://127.0.0.1:3146/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75",
+              "tag": "IMG",
+              "id": "",
+              "cls": "pointer-events-none relative z-10 select-none object-contain object-center"
+            }
+          ],
+          "traceFinal": {
+            "timeMs": 3860.8,
+            "size": 120460,
+            "type": "image",
+            "nodeName": "IMG class='pointer-events-none relative z-10 select-none object-contain object-center'",
+            "candidateIndex": 2
+          }
+        },
+        {
+          "run": 2,
+          "history": [
+            {
+              "startTime": 3152,
+              "renderTime": 3152,
+              "loadTime": 1594.6,
+              "size": 25565,
+              "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1",
+              "tag": "SECTION",
+              "id": "",
+              "cls": "relative flex min-h-[calc(100svh-var(--header-height))] w-full flex-col justify-"
+            },
+            {
+              "startTime": 3248,
+              "renderTime": 3248,
+              "loadTime": 3112.5,
+              "size": 120460,
+              "url": "http://127.0.0.1:3146/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75",
+              "tag": "IMG",
+              "id": "",
+              "cls": "pointer-events-none relative z-10 select-none object-contain object-center"
+            }
+          ],
+          "traceFinal": {
+            "timeMs": 3246,
+            "size": 120460,
+            "type": "image",
+            "nodeName": "IMG class='pointer-events-none relative z-10 select-none object-contain object-center'",
+            "candidateIndex": 2
+          }
+        },
+        {
+          "run": 3,
+          "history": [
+            {
+              "startTime": 2696,
+              "renderTime": 2696,
+              "loadTime": 1570.2,
+              "size": 120460,
+              "url": "http://127.0.0.1:3146/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75",
+              "tag": "IMG",
+              "id": "",
+              "cls": "pointer-events-none relative z-10 select-none object-contain object-center"
+            }
+          ],
+          "traceFinal": {
+            "timeMs": 2693.2,
+            "size": 120460,
+            "type": "image",
+            "nodeName": "IMG class='pointer-events-none relative z-10 select-none object-contain object-center'",
+            "candidateIndex": 1
+          }
+        },
+        {
+          "run": 4,
+          "history": [
+            {
+              "startTime": 2980,
+              "renderTime": 2980,
+              "loadTime": 1924.7,
+              "size": 120460,
+              "url": "http://127.0.0.1:3146/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75",
+              "tag": "IMG",
+              "id": "",
+              "cls": "pointer-events-none relative z-10 select-none object-contain object-center"
+            }
+          ],
+          "traceFinal": {
+            "timeMs": 2976.2,
+            "size": 120460,
+            "type": "image",
+            "nodeName": "IMG class='pointer-events-none relative z-10 select-none object-contain object-center'",
+            "candidateIndex": 1
+          }
+        },
+        {
+          "run": 5,
+          "history": [
+            {
+              "startTime": 2620,
+              "renderTime": 2620,
+              "loadTime": 1618.7,
+              "size": 25565,
+              "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1",
+              "tag": "SECTION",
+              "id": "",
+              "cls": "relative flex min-h-[calc(100svh-var(--header-height))] w-full flex-col justify-"
+            },
+            {
+              "startTime": 2676,
+              "renderTime": 2676,
+              "loadTime": 2589.8,
+              "size": 120460,
+              "url": "http://127.0.0.1:3146/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75",
+              "tag": "IMG",
+              "id": "",
+              "cls": "pointer-events-none relative z-10 select-none object-contain object-center"
+            }
+          ],
+          "traceFinal": {
+            "timeMs": 2673.4,
+            "size": 120460,
+            "type": "image",
+            "nodeName": "IMG class='pointer-events-none relative z-10 select-none object-contain object-center'",
+            "candidateIndex": 2
+          }
+        }
+      ]
+    },
+    "menu": {
+      "lcpMs": {
+        "values": [
+          2332,
+          2388,
+          2220,
+          2292,
+          2228
+        ],
+        "min": 2220,
+        "median": 2292,
+        "max": 2388
+      },
+      "fcpMs": {
+        "values": [
+          2328.6,
+          2385.6,
+          2216.5,
+          2290.9,
+          2224.5
+        ],
+        "min": 2216.5,
+        "median": 2290.9,
+        "max": 2385.6
+      },
+      "tbtTraceMs": {
+        "values": [
+          1303.2,
+          1357.6,
+          1281,
+          1220.9,
+          1070.6
+        ],
+        "min": 1070.6,
+        "median": 1281,
+        "max": 1357.6
+      },
+      "longTasksCount": {
+        "values": [
+          5,
+          4,
+          6,
+          5,
+          4
+        ],
+        "min": 4,
+        "median": 5,
+        "max": 6
+      },
+      "gpuTaskTotalMs": {
+        "values": [
+          3315.4,
+          3309.6,
+          3180.6,
+          3195.1,
+          2973.1
+        ],
+        "min": 2973.1,
+        "median": 3195.1,
+        "max": 3315.4
+      },
+      "layoutMs": {
+        "values": [
+          518.5,
+          568.1,
+          466.2,
+          510.9,
+          494.6
+        ],
+        "min": 466.2,
+        "median": 510.9,
+        "max": 568.1
+      },
+      "lcpElements": [
+        {
+          "run": 1,
+          "history": [
+            {
+              "startTime": 2332,
+              "renderTime": 2332,
+              "loadTime": 1546.9,
+              "size": 25600,
+              "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1",
+              "tag": "DIV",
+              "id": "",
+              "cls": "bg-mavera-red bg-paper-grain text-mavera-cream"
+            }
+          ],
+          "traceFinal": {
+            "timeMs": 2328.6,
+            "size": 25600,
+            "type": "image",
+            "nodeName": "DIV class='bg-mavera-red bg-paper-grain text-mavera-cream'",
+            "candidateIndex": 1
+          }
+        },
+        {
+          "run": 2,
+          "history": [
+            {
+              "startTime": 2388,
+              "renderTime": 2388,
+              "loadTime": 1586.7,
+              "size": 25600,
+              "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1",
+              "tag": "DIV",
+              "id": "",
+              "cls": "bg-mavera-red bg-paper-grain text-mavera-cream"
+            }
+          ],
+          "traceFinal": {
+            "timeMs": 2385.6,
+            "size": 25600,
+            "type": "image",
+            "nodeName": "DIV class='bg-mavera-red bg-paper-grain text-mavera-cream'",
+            "candidateIndex": 1
+          }
+        },
+        {
+          "run": 3,
+          "history": [
+            {
+              "startTime": 2220,
+              "renderTime": 2220,
+              "loadTime": 1570.7,
+              "size": 25600,
+              "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1",
+              "tag": "DIV",
+              "id": "",
+              "cls": "bg-mavera-red bg-paper-grain text-mavera-cream"
+            }
+          ],
+          "traceFinal": {
+            "timeMs": 2216.5,
+            "size": 25600,
+            "type": "image",
+            "nodeName": "DIV class='bg-mavera-red bg-paper-grain text-mavera-cream'",
+            "candidateIndex": 1
+          }
+        },
+        {
+          "run": 4,
+          "history": [
+            {
+              "startTime": 2292,
+              "renderTime": 2292,
+              "loadTime": 1580.7,
+              "size": 25600,
+              "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1",
+              "tag": "DIV",
+              "id": "",
+              "cls": "bg-mavera-red bg-paper-grain text-mavera-cream"
+            }
+          ],
+          "traceFinal": {
+            "timeMs": 2290.9,
+            "size": 25600,
+            "type": "image",
+            "nodeName": "DIV class='bg-mavera-red bg-paper-grain text-mavera-cream'",
+            "candidateIndex": 1
+          }
+        },
+        {
+          "run": 5,
+          "history": [
+            {
+              "startTime": 2228,
+              "renderTime": 2228,
+              "loadTime": 1571.4,
+              "size": 25600,
+              "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1",
+              "tag": "DIV",
+              "id": "",
+              "cls": "bg-mavera-red bg-paper-grain text-mavera-cream"
+            }
+          ],
+          "traceFinal": {
+            "timeMs": 2224.5,
+            "size": 25600,
+            "type": "image",
+            "nodeName": "DIV class='bg-mavera-red bg-paper-grain text-mavera-cream'",
+            "candidateIndex": 1
+          }
+        }
+      ]
+    }
+  },
+  "heroLifecycle4xCpu": {
+    "playing3sWithHooks": {
+      "rafCallsDelta": 362,
+      "texImage2DDelta": 181,
+      "videoStartSec": 1.509,
+      "videoEndSec": 5.3864
+    },
+    "playing3sCleanTraceNoJsSampling": {
+      "runTaskMs": 2953.5,
+      "fireAnimationFrameCount": 345,
+      "fireAnimationFrameTotalMs": 677.9,
+      "fireAnimationFrameMedianMs": 1.85,
+      "fireAnimationFrameP95Ms": 3.37,
+      "fireAnimationFrameMaxMs": 7.92,
+      "layerizeMs": 624.2,
+      "paintMs": 415.7,
+      "layoutMs": 284.3,
+      "commitMs": 226.2,
+      "updateLayoutTreeMs": 186.7,
+      "prePaintMs": 158.7,
+      "intersectionObserverComputeMs": 117.9
+    },
+    "holding3s": {
+      "rafCallsDelta": 0,
+      "texImage2DDelta": 0,
+      "videoPaused": true,
+      "videoEnded": true,
+      "longTasksCount": 0,
+      "runTaskMs": 0.2,
+      "gpuTaskTotalMs": 1.5
+    },
+    "offscreen3s": {
+      "rafCallsDelta": 4,
+      "texImage2DDelta": 0,
+      "scrollY": 2252
+    }
+  },
+  "menuFilterInteraction4xCpu": {
+    "longTasksCount": 2,
+    "longTasks": [
+      {
+        "startMs": 1001042.4,
+        "durMs": 95
+      },
+      {
+        "startMs": 1001609.1,
+        "durMs": 119.4
+      }
+    ],
+    "tbtMs": 114.4,
+    "paintMs": 201.5,
+    "eventDispatchMs": 182.2,
+    "updateLayoutTreeMs": 121.3,
+    "layoutMs": 22.6,
+    "gpuTaskTotalMs": 940
+  }
+}

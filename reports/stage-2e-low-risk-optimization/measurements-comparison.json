@@ -1,0 +1,1831 @@
+{
+  "tool": "Chrome 158 + DevTools Performance/CDP (non-Lighthouse)",
+  "modes": {
+    "baseline": {
+      "homeMobile": {
+        "fcpMs": {
+          "min": 2090.9,
+          "median": 2191.4,
+          "max": 2639
+        },
+        "lcpMs": {
+          "min": 2328,
+          "median": 2404,
+          "max": 2656
+        },
+        "tbtMs": {
+          "min": 1383.3,
+          "median": 1405.7,
+          "max": 1680.7
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 593.7,
+          "median": 593.7,
+          "max": 593.7
+        },
+        "requestsCount": {
+          "min": 30,
+          "median": 30,
+          "max": 30
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 2,
+          "median": 2,
+          "max": 2
+        },
+        "lcpTags": [
+          "IMG"
+        ],
+        "lcpUrls": [
+          "/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75"
+        ],
+        "ttfbMs": 150.2,
+        "lcpLoadMs": 2115.2,
+        "cssTransferKB": 13.7,
+        "jsCount": 11,
+        "jsTransferKB": 236.3,
+        "posterReq": {
+          "prio": "Low",
+          "startMs": 262.7,
+          "endMs": 1578.1,
+          "kb": 15.5
+        },
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 225.6,
+            "endMs": 1378,
+            "kb": 5.6
+          },
+          {
+            "file": "mavera-logo-white.svg",
+            "prio": "Low",
+            "startMs": 227.4,
+            "endMs": 1362.4,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      },
+      "homeDesktop": {
+        "fcpMs": {
+          "min": 430.6,
+          "median": 452.2,
+          "max": 481.5
+        },
+        "lcpMs": {
+          "min": 432,
+          "median": 456,
+          "max": 484
+        },
+        "tbtMs": {
+          "min": 56.3,
+          "median": 74.9,
+          "max": 88.8
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 4073.3,
+          "median": 4073.3,
+          "max": 4073.3
+        },
+        "requestsCount": {
+          "min": 30,
+          "median": 30,
+          "max": 30
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 2,
+          "median": 2,
+          "max": 2
+        },
+        "lcpTags": [
+          "IMG"
+        ],
+        "lcpUrls": [
+          "/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75"
+        ],
+        "ttfbMs": 40.2,
+        "lcpLoadMs": 424.1,
+        "cssTransferKB": 13.7,
+        "jsCount": 11,
+        "jsTransferKB": 236.3,
+        "posterReq": {
+          "prio": "Low",
+          "startMs": 68.9,
+          "endMs": 334.4,
+          "kb": 15.5
+        },
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 65.6,
+            "endMs": 304.5,
+            "kb": 5.6
+          },
+          {
+            "file": "mavera-logo-white.svg",
+            "prio": "Low",
+            "startMs": 65.7,
+            "endMs": 303.5,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      },
+      "menuMobile": {
+        "fcpMs": {
+          "min": 1666.1,
+          "median": 1790.9,
+          "max": 1865.4
+        },
+        "lcpMs": {
+          "min": 1668,
+          "median": 1792,
+          "max": 1868
+        },
+        "tbtMs": {
+          "min": 1371,
+          "median": 1485.9,
+          "max": 1595.5
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 491.5,
+          "median": 491.5,
+          "max": 491.5
+        },
+        "requestsCount": {
+          "min": 27,
+          "median": 27,
+          "max": 27
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 2,
+          "median": 2,
+          "max": 2
+        },
+        "lcpTags": [
+          "DIV"
+        ],
+        "lcpUrls": [
+          "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1"
+        ],
+        "ttfbMs": 150.1,
+        "lcpLoadMs": 926.3,
+        "cssTransferKB": 13.7,
+        "jsCount": 11,
+        "jsTransferKB": 236.3,
+        "posterReq": null,
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 208.5,
+            "endMs": 1351.6,
+            "kb": 5.6
+          },
+          {
+            "file": "mavera-logo-white.svg",
+            "prio": "Low",
+            "startMs": 209.9,
+            "endMs": 1247.5,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      },
+      "menuDesktop": {
+        "fcpMs": {
+          "min": 401.5,
+          "median": 450.9,
+          "max": 454.2
+        },
+        "lcpMs": {
+          "min": 404,
+          "median": 452,
+          "max": 456
+        },
+        "tbtMs": {
+          "min": 36.4,
+          "median": 70.9,
+          "max": 82.8
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 491.5,
+          "median": 491.5,
+          "max": 491.5
+        },
+        "requestsCount": {
+          "min": 27,
+          "median": 27,
+          "max": 27
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 2,
+          "median": 2,
+          "max": 2
+        },
+        "lcpTags": [
+          "DIV"
+        ],
+        "lcpUrls": [
+          "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1"
+        ],
+        "ttfbMs": 40.2,
+        "lcpLoadMs": 192.3,
+        "cssTransferKB": 13.7,
+        "jsCount": 11,
+        "jsTransferKB": 236.3,
+        "posterReq": null,
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 60.5,
+            "endMs": 273.9,
+            "kb": 5.6
+          },
+          {
+            "file": "mavera-logo-white.svg",
+            "prio": "Low",
+            "startMs": 60.6,
+            "endMs": 299.1,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      }
+    },
+    "step1-poster-logo": {
+      "homeMobile": {
+        "fcpMs": {
+          "min": 2070.5,
+          "median": 2179,
+          "max": 2884.1
+        },
+        "lcpMs": {
+          "min": 2296,
+          "median": 2460,
+          "max": 2892
+        },
+        "tbtMs": {
+          "min": 1294.5,
+          "median": 1445.9,
+          "max": 1597.5
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 588.1,
+          "median": 588.1,
+          "max": 588.1
+        },
+        "requestsCount": {
+          "min": 29,
+          "median": 29,
+          "max": 29
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 2,
+          "median": 2,
+          "max": 2
+        },
+        "lcpTags": [
+          "IMG"
+        ],
+        "lcpUrls": [
+          "/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75"
+        ],
+        "ttfbMs": 150.3,
+        "lcpLoadMs": 2370,
+        "cssTransferKB": 13.7,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": {
+          "prio": "High",
+          "startMs": 268.1,
+          "endMs": 2265.7,
+          "kb": 15.5
+        },
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 219.5,
+            "endMs": 1858.5,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      },
+      "homeDesktop": {
+        "fcpMs": {
+          "min": 452,
+          "median": 503.9,
+          "max": 536.5
+        },
+        "lcpMs": {
+          "min": 452,
+          "median": 504,
+          "max": 580
+        },
+        "tbtMs": {
+          "min": 66.5,
+          "median": 124.2,
+          "max": 130.3
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 4067.7,
+          "median": 4067.7,
+          "max": 4067.7
+        },
+        "requestsCount": {
+          "min": 29,
+          "median": 29,
+          "max": 29
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 2,
+          "median": 2,
+          "max": 2
+        },
+        "lcpTags": [
+          "IMG"
+        ],
+        "lcpUrls": [
+          "/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75"
+        ],
+        "ttfbMs": 40.2,
+        "lcpLoadMs": 496.1,
+        "cssTransferKB": 13.7,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": {
+          "prio": "High",
+          "startMs": 86,
+          "endMs": 327.2,
+          "kb": 15.5
+        },
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 81.5,
+            "endMs": 352.1,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      },
+      "menuMobile": {
+        "fcpMs": {
+          "min": 1611.4,
+          "median": 1765.7,
+          "max": 2241.5
+        },
+        "lcpMs": {
+          "min": 1612,
+          "median": 1768,
+          "max": 2244
+        },
+        "tbtMs": {
+          "min": 1132.8,
+          "median": 1289.6,
+          "max": 1551.6
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 485.8,
+          "median": 485.8,
+          "max": 485.8
+        },
+        "requestsCount": {
+          "min": 26,
+          "median": 26,
+          "max": 26
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 2,
+          "median": 2,
+          "max": 2
+        },
+        "lcpTags": [
+          "DIV"
+        ],
+        "lcpUrls": [
+          "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1"
+        ],
+        "ttfbMs": 150.1,
+        "lcpLoadMs": 907.3,
+        "cssTransferKB": 13.7,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": null,
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 211.1,
+            "endMs": 1265.9,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      },
+      "menuDesktop": {
+        "fcpMs": {
+          "min": 394.1,
+          "median": 403.9,
+          "max": 434.9
+        },
+        "lcpMs": {
+          "min": 396,
+          "median": 404,
+          "max": 436
+        },
+        "tbtMs": {
+          "min": 27.4,
+          "median": 47,
+          "max": 63.3
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 485.8,
+          "median": 485.8,
+          "max": 485.8
+        },
+        "requestsCount": {
+          "min": 26,
+          "median": 26,
+          "max": 26
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 2,
+          "median": 2,
+          "max": 2
+        },
+        "lcpTags": [
+          "DIV"
+        ],
+        "lcpUrls": [
+          "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1"
+        ],
+        "ttfbMs": 40.1,
+        "lcpLoadMs": 304.1,
+        "cssTransferKB": 13.7,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": null,
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 61,
+            "endMs": 295.8,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      }
+    },
+    "step2-css": {
+      "homeMobile": {
+        "fcpMs": {
+          "min": 1936.7,
+          "median": 2161.3,
+          "max": 2658.4
+        },
+        "lcpMs": {
+          "min": 2480,
+          "median": 2772,
+          "max": 3160
+        },
+        "tbtMs": {
+          "min": 1726.7,
+          "median": 2062.1,
+          "max": 2516.4
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 587.6,
+          "median": 587.6,
+          "max": 587.6
+        },
+        "requestsCount": {
+          "min": 28,
+          "median": 28,
+          "max": 28
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "lcpTags": [
+          "IMG"
+        ],
+        "lcpUrls": [
+          "/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75"
+        ],
+        "ttfbMs": 150.2,
+        "lcpLoadMs": 2158.2,
+        "cssTransferKB": 13.2,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": {
+          "prio": "High",
+          "startMs": 255.7,
+          "endMs": 1472.4,
+          "kb": 15.5
+        },
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 217.3,
+            "endMs": 1380.6,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      },
+      "homeDesktop": {
+        "fcpMs": {
+          "min": 425,
+          "median": 428,
+          "max": 454.1
+        },
+        "lcpMs": {
+          "min": 428,
+          "median": 456,
+          "max": 464
+        },
+        "tbtMs": {
+          "min": 40.3,
+          "median": 64.3,
+          "max": 67.8
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 4067.2,
+          "median": 4067.2,
+          "max": 4067.2
+        },
+        "requestsCount": {
+          "min": 28,
+          "median": 28,
+          "max": 28
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "lcpTags": [
+          "IMG"
+        ],
+        "lcpUrls": [
+          "/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75"
+        ],
+        "ttfbMs": 40.1,
+        "lcpLoadMs": 376.3,
+        "cssTransferKB": 13.2,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": {
+          "prio": "High",
+          "startMs": 60.8,
+          "endMs": 296.3,
+          "kb": 15.5
+        },
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 57.4,
+            "endMs": 296.6,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      },
+      "menuMobile": {
+        "fcpMs": {
+          "min": 1668.4,
+          "median": 1689.3,
+          "max": 2040.5
+        },
+        "lcpMs": {
+          "min": 1672,
+          "median": 1692,
+          "max": 2044
+        },
+        "tbtMs": {
+          "min": 791.3,
+          "median": 1282.7,
+          "max": 1371.9
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 485.3,
+          "median": 485.3,
+          "max": 485.3
+        },
+        "requestsCount": {
+          "min": 25,
+          "median": 25,
+          "max": 25
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "lcpTags": [
+          "DIV"
+        ],
+        "lcpUrls": [
+          "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1"
+        ],
+        "ttfbMs": 150.1,
+        "lcpLoadMs": 911.2,
+        "cssTransferKB": 13.2,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": null,
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 216.9,
+            "endMs": 1268.9,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      },
+      "menuDesktop": {
+        "fcpMs": {
+          "min": 364.9,
+          "median": 365,
+          "max": 368.5
+        },
+        "lcpMs": {
+          "min": 368,
+          "median": 368,
+          "max": 372
+        },
+        "tbtMs": {
+          "min": 7.9,
+          "median": 15.3,
+          "max": 16
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 485.3,
+          "median": 485.3,
+          "max": 485.3
+        },
+        "requestsCount": {
+          "min": 25,
+          "median": 25,
+          "max": 25
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "lcpTags": [
+          "DIV"
+        ],
+        "lcpUrls": [
+          "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1"
+        ],
+        "ttfbMs": 40.2,
+        "lcpLoadMs": 190,
+        "cssTransferKB": 13.2,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": null,
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 54.9,
+            "endMs": 252.3,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      }
+    },
+    "step3-fonts-fraunces": {
+      "homeMobile": {
+        "fcpMs": {
+          "min": 1827.7,
+          "median": 1835.3,
+          "max": 2415.5
+        },
+        "lcpMs": {
+          "min": 1828,
+          "median": 1836,
+          "max": 2416
+        },
+        "tbtMs": {
+          "min": 1745.8,
+          "median": 1841.8,
+          "max": 2330.7
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 586.9,
+          "median": 586.9,
+          "max": 586.9
+        },
+        "requestsCount": {
+          "min": 28,
+          "median": 28,
+          "max": 28
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "lcpTags": [
+          "IMG"
+        ],
+        "lcpUrls": [
+          "/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75"
+        ],
+        "ttfbMs": 150.1,
+        "lcpLoadMs": 1006.2,
+        "cssTransferKB": 13.2,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": {
+          "prio": "High",
+          "startMs": 226.1,
+          "endMs": 868.2,
+          "kb": 15.5
+        },
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 195,
+            "endMs": 620.1,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "94ec37dcccf699ae-s.3wmv5ne0imlbe.woff2 (36 KB)",
+          "6ed8969dd57745a7-s.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "3701edd8d4078615-s.19eg-53zltc04.woff2 (33.1 KB)",
+          "e3a4235dd946a448-s.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      },
+      "homeDesktop": {
+        "fcpMs": {
+          "min": 372,
+          "median": 393.7,
+          "max": 402.7
+        },
+        "lcpMs": {
+          "min": 372,
+          "median": 396,
+          "max": 404
+        },
+        "tbtMs": {
+          "min": 85.6,
+          "median": 88.4,
+          "max": 114.8
+        },
+        "cls": {
+          "min": 0.0043,
+          "median": 0.0043,
+          "max": 0.0043
+        },
+        "totalTransferKB": {
+          "min": 4066.4,
+          "median": 4066.4,
+          "max": 4066.4
+        },
+        "requestsCount": {
+          "min": 28,
+          "median": 28,
+          "max": 28
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "lcpTags": [
+          "IMG"
+        ],
+        "lcpUrls": [
+          "/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75"
+        ],
+        "ttfbMs": 40,
+        "lcpLoadMs": 217.1,
+        "cssTransferKB": 13.2,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": {
+          "prio": "High",
+          "startMs": 62.2,
+          "endMs": 178.1,
+          "kb": 15.5
+        },
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 60.2,
+            "endMs": 145,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "94ec37dcccf699ae-s.3wmv5ne0imlbe.woff2 (36 KB)",
+          "6ed8969dd57745a7-s.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "3701edd8d4078615-s.19eg-53zltc04.woff2 (33.1 KB)",
+          "e3a4235dd946a448-s.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      },
+      "menuMobile": {
+        "fcpMs": {
+          "min": 1533.7,
+          "median": 1602,
+          "max": 1654.5
+        },
+        "lcpMs": {
+          "min": 1536,
+          "median": 1604,
+          "max": 1656
+        },
+        "tbtMs": {
+          "min": 1283.6,
+          "median": 1385.1,
+          "max": 1504.7
+        },
+        "cls": {
+          "min": 0.0001,
+          "median": 0.0005,
+          "max": 0.0005
+        },
+        "totalTransferKB": {
+          "min": 444.8,
+          "median": 444.8,
+          "max": 444.8
+        },
+        "requestsCount": {
+          "min": 24,
+          "median": 24,
+          "max": 24
+        },
+        "fontTransferKB": {
+          "min": 162.2,
+          "median": 162.2,
+          "max": 162.2
+        },
+        "cssCount": {
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "lcpTags": [
+          "DIV"
+        ],
+        "lcpUrls": [
+          "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1"
+        ],
+        "ttfbMs": 150.2,
+        "lcpLoadMs": 749.9,
+        "cssTransferKB": 13.2,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": null,
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 198.8,
+            "endMs": 540.7,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 5,
+        "fontFiles": [
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "94ec37dcccf699ae-s.3wmv5ne0imlbe.woff2 (36 KB)",
+          "6ed8969dd57745a7-s.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "3701edd8d4078615-s.19eg-53zltc04.woff2 (33.1 KB)"
+        ]
+      },
+      "menuDesktop": {
+        "fcpMs": {
+          "min": 325.7,
+          "median": 354.8,
+          "max": 355.4
+        },
+        "lcpMs": {
+          "min": 328,
+          "median": 356,
+          "max": 356
+        },
+        "tbtMs": {
+          "min": 41.3,
+          "median": 68.2,
+          "max": 68.9
+        },
+        "cls": {
+          "min": 0.0001,
+          "median": 0.0001,
+          "max": 0.0001
+        },
+        "totalTransferKB": {
+          "min": 444.8,
+          "median": 444.8,
+          "max": 444.8
+        },
+        "requestsCount": {
+          "min": 24,
+          "median": 24,
+          "max": 24
+        },
+        "fontTransferKB": {
+          "min": 162.2,
+          "median": 162.2,
+          "max": 162.2
+        },
+        "cssCount": {
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "lcpTags": [
+          "DIV"
+        ],
+        "lcpUrls": [
+          "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1"
+        ],
+        "ttfbMs": 40.2,
+        "lcpLoadMs": 176.9,
+        "cssTransferKB": 13.2,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": null,
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 60.6,
+            "endMs": 140.4,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 5,
+        "fontFiles": [
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "94ec37dcccf699ae-s.3wmv5ne0imlbe.woff2 (36 KB)",
+          "6ed8969dd57745a7-s.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "3701edd8d4078615-s.19eg-53zltc04.woff2 (33.1 KB)"
+        ]
+      }
+    },
+    "step3b-fonts-jakarta": {
+      "homeMobile": {
+        "fcpMs": {
+          "min": 1970.3,
+          "median": 2160.7,
+          "max": 3311.5
+        },
+        "lcpMs": {
+          "min": 1972,
+          "median": 2164,
+          "max": 3312
+        },
+        "tbtMs": {
+          "min": 1640.3,
+          "median": 2006.6,
+          "max": 2321.9
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 587.2,
+          "median": 587.2,
+          "max": 587.2
+        },
+        "requestsCount": {
+          "min": 28,
+          "median": 28,
+          "max": 28
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "lcpTags": [
+          "IMG"
+        ],
+        "lcpUrls": [
+          "/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75"
+        ],
+        "ttfbMs": 150.4,
+        "lcpLoadMs": 1475,
+        "cssTransferKB": 13.2,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": {
+          "prio": "High",
+          "startMs": 256.6,
+          "endMs": 1214.8,
+          "kb": 15.5
+        },
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 223.1,
+            "endMs": 1309.3,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)",
+          "d8aeca813a9ab546-s.18rizl4rsrl42.woff2 (26.9 KB)",
+          "9f5a2b9f13a4ecbb-s.35a5cae5tspm2.woff2 (21.5 KB)"
+        ]
+      },
+      "homeDesktop": {
+        "fcpMs": {
+          "min": 423.7,
+          "median": 432,
+          "max": 464.9
+        },
+        "lcpMs": {
+          "min": 424,
+          "median": 432,
+          "max": 468
+        },
+        "tbtMs": {
+          "min": 74.5,
+          "median": 84.4,
+          "max": 121.4
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 4066.8,
+          "median": 4066.8,
+          "max": 4066.8
+        },
+        "requestsCount": {
+          "min": 28,
+          "median": 28,
+          "max": 29
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "lcpTags": [
+          "IMG"
+        ],
+        "lcpUrls": [
+          "/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75"
+        ],
+        "ttfbMs": 40.2,
+        "lcpLoadMs": 220.7,
+        "cssTransferKB": 13.2,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": {
+          "prio": "High",
+          "startMs": 65.5,
+          "endMs": 185.8,
+          "kb": 15.5
+        },
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 62,
+            "endMs": 249.7,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)",
+          "d8aeca813a9ab546-s.18rizl4rsrl42.woff2 (26.9 KB)",
+          "9f5a2b9f13a4ecbb-s.35a5cae5tspm2.woff2 (21.5 KB)"
+        ]
+      },
+      "menuMobile": {
+        "fcpMs": {
+          "min": 1509.5,
+          "median": 1618,
+          "max": 1712.5
+        },
+        "lcpMs": {
+          "min": 1512,
+          "median": 1620,
+          "max": 1716
+        },
+        "tbtMs": {
+          "min": 1155.8,
+          "median": 1170,
+          "max": 1353.9
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0.0004
+        },
+        "totalTransferKB": {
+          "min": 484.9,
+          "median": 484.9,
+          "max": 484.9
+        },
+        "requestsCount": {
+          "min": 25,
+          "median": 25,
+          "max": 25
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "lcpTags": [
+          "DIV"
+        ],
+        "lcpUrls": [
+          "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1"
+        ],
+        "ttfbMs": 150.1,
+        "lcpLoadMs": 851.2,
+        "cssTransferKB": 13.2,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": null,
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 204.1,
+            "endMs": 581.1,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)",
+          "d8aeca813a9ab546-s.18rizl4rsrl42.woff2 (26.9 KB)",
+          "9f5a2b9f13a4ecbb-s.35a5cae5tspm2.woff2 (21.5 KB)"
+        ]
+      },
+      "menuDesktop": {
+        "fcpMs": {
+          "min": 370,
+          "median": 387.3,
+          "max": 388.5
+        },
+        "lcpMs": {
+          "min": 372,
+          "median": 388,
+          "max": 392
+        },
+        "tbtMs": {
+          "min": 27.5,
+          "median": 44,
+          "max": 44.2
+        },
+        "cls": {
+          "min": 0.0009,
+          "median": 0.0009,
+          "max": 0.0009
+        },
+        "totalTransferKB": {
+          "min": 484.9,
+          "median": 484.9,
+          "max": 484.9
+        },
+        "requestsCount": {
+          "min": 25,
+          "median": 25,
+          "max": 25
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "lcpTags": [
+          "DIV"
+        ],
+        "lcpUrls": [
+          "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1"
+        ],
+        "ttfbMs": 40.1,
+        "lcpLoadMs": 191.2,
+        "cssTransferKB": 13.2,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": null,
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 63.1,
+            "endMs": 151.4,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)",
+          "d8aeca813a9ab546-s.18rizl4rsrl42.woff2 (26.9 KB)",
+          "9f5a2b9f13a4ecbb-s.35a5cae5tspm2.woff2 (21.5 KB)"
+        ]
+      }
+    },
+    "final": {
+      "homeMobile": {
+        "fcpMs": {
+          "min": 1895.1,
+          "median": 2105.3,
+          "max": 2501.5
+        },
+        "lcpMs": {
+          "min": 2396,
+          "median": 2656,
+          "max": 2864
+        },
+        "tbtMs": {
+          "min": 1484.3,
+          "median": 1924.2,
+          "max": 2146.9
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 587.6,
+          "median": 587.6,
+          "max": 587.6
+        },
+        "requestsCount": {
+          "min": 28,
+          "median": 28,
+          "max": 28
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "lcpTags": [
+          "IMG"
+        ],
+        "lcpUrls": [
+          "/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75"
+        ],
+        "ttfbMs": 150.2,
+        "lcpLoadMs": 2002.2,
+        "cssTransferKB": 13.2,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": {
+          "prio": "High",
+          "startMs": 239.5,
+          "endMs": 1461.5,
+          "kb": 15.5
+        },
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 203.8,
+            "endMs": 1362.8,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      },
+      "homeDesktop": {
+        "fcpMs": {
+          "min": 401.9,
+          "median": 414.5,
+          "max": 423.4
+        },
+        "lcpMs": {
+          "min": 416,
+          "median": 424,
+          "max": 424
+        },
+        "tbtMs": {
+          "min": 39,
+          "median": 49.6,
+          "max": 52.4
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 4067.2,
+          "median": 4067.2,
+          "max": 4067.2
+        },
+        "requestsCount": {
+          "min": 28,
+          "median": 28,
+          "max": 28
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "lcpTags": [
+          "IMG"
+        ],
+        "lcpUrls": [
+          "/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75"
+        ],
+        "ttfbMs": 40.1,
+        "lcpLoadMs": 367.6,
+        "cssTransferKB": 13.2,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": {
+          "prio": "High",
+          "startMs": 62.1,
+          "endMs": 290.1,
+          "kb": 15.5
+        },
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 59.5,
+            "endMs": 287,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      },
+      "menuMobile": {
+        "fcpMs": {
+          "min": 1657.8,
+          "median": 1708,
+          "max": 1812
+        },
+        "lcpMs": {
+          "min": 1660,
+          "median": 1708,
+          "max": 1812
+        },
+        "tbtMs": {
+          "min": 1240.5,
+          "median": 1264.2,
+          "max": 1536.7
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 485.3,
+          "median": 485.3,
+          "max": 485.3
+        },
+        "requestsCount": {
+          "min": 25,
+          "median": 25,
+          "max": 25
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "lcpTags": [
+          "DIV"
+        ],
+        "lcpUrls": [
+          "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1"
+        ],
+        "ttfbMs": 150.2,
+        "lcpLoadMs": 893.6,
+        "cssTransferKB": 13.2,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": null,
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 206.9,
+            "endMs": 1278,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      },
+      "menuDesktop": {
+        "fcpMs": {
+          "min": 382.3,
+          "median": 402.6,
+          "max": 413.1
+        },
+        "lcpMs": {
+          "min": 384,
+          "median": 404,
+          "max": 416
+        },
+        "tbtMs": {
+          "min": 24,
+          "median": 34.5,
+          "max": 40.9
+        },
+        "cls": {
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "totalTransferKB": {
+          "min": 485.3,
+          "median": 485.3,
+          "max": 485.3
+        },
+        "requestsCount": {
+          "min": 25,
+          "median": 25,
+          "max": 25
+        },
+        "fontTransferKB": {
+          "min": 201.9,
+          "median": 201.9,
+          "max": 201.9
+        },
+        "cssCount": {
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "lcpTags": [
+          "DIV"
+        ],
+        "lcpUrls": [
+          "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 1"
+        ],
+        "ttfbMs": 40.2,
+        "lcpLoadMs": 199.1,
+        "cssTransferKB": 13.2,
+        "jsCount": 11,
+        "jsTransferKB": 236.4,
+        "posterReq": null,
+        "logoReqs": [
+          {
+            "file": "mavera-logo-red.svg",
+            "prio": "Low",
+            "startMs": 62.4,
+            "endMs": 274,
+            "kb": 5.6
+          }
+        ],
+        "fontCount": 6,
+        "fontFiles": [
+          "3701edd8d4078615-s.p.19eg-53zltc04.woff2 (33.1 KB)",
+          "6ed8969dd57745a7-s.p.1f89cjewv-6ro.woff2 (44.8 KB)",
+          "94ec37dcccf699ae-s.p.3wmv5ne0imlbe.woff2 (36 KB)",
+          "9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2 (21.5 KB)",
+          "d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2 (26.9 KB)",
+          "e3a4235dd946a448-s.p.176zrjx5stitd.woff2 (39.8 KB)"
+        ]
+      }
+    }
+  }
+}

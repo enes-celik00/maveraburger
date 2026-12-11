@@ -1,0 +1,522 @@
+{
+  "timestamp": "2026-12-10T20:45:45.580Z",
+  "baseUrl": "http://127.0.0.1:3161",
+  "menuMobile": {
+    "runsCount": 5,
+    "fcpMs": {
+      "min": 1527.27,
+      "median": 1652.05,
+      "max": 1853.59,
+      "values": [
+        1853.59,
+        1527.27,
+        1537.87,
+        1652.05,
+        1662.7
+      ]
+    },
+    "lcpMs": {
+      "min": 1528,
+      "median": 1656,
+      "max": 1856,
+      "values": [
+        1856,
+        1528,
+        1540,
+        1656,
+        1664
+      ]
+    },
+    "tbtMs": {
+      "min": 224.87,
+      "median": 316.76,
+      "max": 412.29,
+      "values": [
+        232.1,
+        224.87,
+        316.76,
+        412.29,
+        356.75
+      ]
+    },
+    "cls": {
+      "min": 0,
+      "median": 0,
+      "max": 0,
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "longTasksCount": {
+      "min": 2,
+      "median": 2,
+      "max": 3,
+      "values": [
+        2,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    "maxLongTaskMs": {
+      "min": 168.76,
+      "median": 253.01,
+      "max": 333.23,
+      "values": [
+        253.01,
+        168.76,
+        245.53,
+        333.23,
+        271.25
+      ]
+    },
+    "totalTransferKB": 409.8,
+    "requestsCount": 19,
+    "jsTransferKB": 161.6,
+    "jsCount": 8,
+    "cssTransferKB": 17.8,
+    "cssCount": 1,
+    "fontTransferKB": 201.9,
+    "fontCount": 6,
+    "htmlTransferKB": 19.2,
+    "lcpTags": [
+      "DIV"
+    ],
+    "lcpUrls": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACAAgMAAAC+UIlYAAAADFBMVEW7vra/wruzpcnN"
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedNet": []
+  },
+  "menuDesktop": {
+    "runsCount": 3,
+    "fcpMs": {
+      "min": 384.2,
+      "median": 393.74,
+      "max": 402.48,
+      "values": [
+        402.48,
+        393.74,
+        384.2
+      ]
+    },
+    "lcpMs": {
+      "min": 388,
+      "median": 396,
+      "max": 404,
+      "values": [
+        404,
+        396,
+        388
+      ]
+    },
+    "tbtMs": {
+      "min": 0,
+      "median": 0,
+      "max": 0.32,
+      "values": [
+        0.32,
+        0,
+        0
+      ]
+    },
+    "cls": {
+      "min": 0,
+      "median": 0,
+      "max": 0,
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "longTasksCount": {
+      "min": 0,
+      "median": 0,
+      "max": 1,
+      "values": [
+        1,
+        0,
+        0
+      ]
+    },
+    "maxLongTaskMs": {
+      "min": 0,
+      "median": 0,
+      "max": 50.32,
+      "values": [
+        50.32,
+        0,
+        0
+      ]
+    },
+    "totalTransferKB": 409.8,
+    "requestsCount": 19,
+    "jsTransferKB": 161.6,
+    "jsCount": 8,
+    "cssTransferKB": 17.8,
+    "cssCount": 1,
+    "fontTransferKB": 201.9,
+    "fontCount": 6,
+    "htmlTransferKB": 19.2,
+    "lcpTags": [
+      "H1"
+    ],
+    "lcpUrls": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedNet": []
+  },
+  "menuJsCoverage": {
+    "totalRawKB": 519.1,
+    "unusedRawKB": 293.9,
+    "unusedPct": 56.6,
+    "topScripts": [
+      {
+        "file": "0yyh_w5anu0ik.js",
+        "totalKB": 224,
+        "unusedKB": 147.4,
+        "unusedPct": 65.8
+      },
+      {
+        "file": "29im9a_q_u_l3.js",
+        "totalKB": 167.5,
+        "unusedKB": 93.5,
+        "unusedPct": 55.8
+      },
+      {
+        "file": "3x-_0g4zqnc97.js",
+        "totalKB": 28.8,
+        "unusedKB": 14.6,
+        "unusedPct": 50.6
+      },
+      {
+        "file": "0if3qk515n3tj.js",
+        "totalKB": 28.5,
+        "unusedKB": 14.1,
+        "unusedPct": 49.3
+      },
+      {
+        "file": "2eief884u8hl2.js",
+        "totalKB": 32.5,
+        "unusedKB": 12.2,
+        "unusedPct": 37.7
+      },
+      {
+        "file": "turbopack-2lihmh2pdnr2x.js",
+        "totalKB": 10.3,
+        "unusedKB": 5.6,
+        "unusedPct": 54.7
+      },
+      {
+        "file": "0g872_6n-av-q.js",
+        "totalKB": 22,
+        "unusedKB": 4.5,
+        "unusedPct": 20.3
+      },
+      {
+        "file": "1oyrxi90x4jw8.js",
+        "totalKB": 5.4,
+        "unusedKB": 2,
+        "unusedPct": 36.9
+      }
+    ]
+  },
+  "menuCategoryFilter": [
+    {
+      "filterToHamburgerMs": 37.20000000298023,
+      "filterToAllMs": 41.399999998509884,
+      "filteredCount": 10,
+      "restoredCount": 41,
+      "longTasks": [],
+      "maxTaskMs": 0,
+      "layoutMs": 7.6,
+      "paintMs": 129.3,
+      "updateLayoutTreeMs": 120.3,
+      "eventDispatchMs": 27.5
+    },
+    {
+      "filterToHamburgerMs": 29.5,
+      "filterToAllMs": 39.399999998509884,
+      "filteredCount": 10,
+      "restoredCount": 41,
+      "longTasks": [],
+      "maxTaskMs": 0,
+      "layoutMs": 8.8,
+      "paintMs": 126.6,
+      "updateLayoutTreeMs": 115,
+      "eventDispatchMs": 23.2
+    },
+    {
+      "filterToHamburgerMs": 32.70000000298023,
+      "filterToAllMs": 52.399999998509884,
+      "filteredCount": 10,
+      "restoredCount": 41,
+      "longTasks": [],
+      "maxTaskMs": 0,
+      "layoutMs": 7.7,
+      "paintMs": 164.2,
+      "updateLayoutTreeMs": 109.8,
+      "eventDispatchMs": 21.1
+    },
+    {
+      "filterToHamburgerMs": 35.5,
+      "filterToAllMs": 62,
+      "filteredCount": 10,
+      "restoredCount": 41,
+      "longTasks": [],
+      "maxTaskMs": 0,
+      "layoutMs": 9,
+      "paintMs": 119.4,
+      "updateLayoutTreeMs": 110.5,
+      "eventDispatchMs": 24.8
+    },
+    {
+      "filterToHamburgerMs": 52.70000000298023,
+      "filterToAllMs": 60.399999998509884,
+      "filteredCount": 10,
+      "restoredCount": 41,
+      "longTasks": [],
+      "maxTaskMs": 0,
+      "layoutMs": 11.8,
+      "paintMs": 147.1,
+      "updateLayoutTreeMs": 95.4,
+      "eventDispatchMs": 21.9
+    }
+  ],
+  "homeMobile": {
+    "runsCount": 5,
+    "fcpMs": {
+      "min": 1622.72,
+      "median": 1892.46,
+      "max": 2027.9,
+      "values": [
+        2027.9,
+        1644.51,
+        1622.72,
+        1892.46,
+        1936.69
+      ]
+    },
+    "lcpMs": {
+      "min": 1848,
+      "median": 2072,
+      "max": 2144,
+      "values": [
+        2108,
+        1868,
+        1848,
+        2144,
+        2072
+      ]
+    },
+    "tbtMs": {
+      "min": 267.27,
+      "median": 335.41,
+      "max": 434.5,
+      "values": [
+        374.15,
+        335.41,
+        267.27,
+        434.5,
+        312.85
+      ]
+    },
+    "cls": {
+      "min": 0,
+      "median": 0,
+      "max": 0,
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "longTasksCount": {
+      "min": 2,
+      "median": 3,
+      "max": 5,
+      "values": [
+        3,
+        3,
+        2,
+        5,
+        5
+      ]
+    },
+    "maxLongTaskMs": {
+      "min": 200.05,
+      "median": 245.88,
+      "max": 327.96,
+      "values": [
+        327.96,
+        221.51,
+        200.05,
+        245.88,
+        253.7
+      ]
+    },
+    "totalTransferKB": 600.2,
+    "requestsCount": 27,
+    "jsTransferKB": 232.9,
+    "jsCount": 11,
+    "cssTransferKB": 17.8,
+    "cssCount": 1,
+    "fontTransferKB": 201.9,
+    "fontCount": 6,
+    "htmlTransferKB": 27.7,
+    "lcpTags": [
+      "IMG"
+    ],
+    "lcpUrls": [
+      "http://127.0.0.1:3161/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=828&q=75"
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedNet": []
+  },
+  "homeDesktop": {
+    "runsCount": 3,
+    "fcpMs": {
+      "min": 395.78,
+      "median": 407.96,
+      "max": 458.67,
+      "values": [
+        458.67,
+        407.96,
+        395.78
+      ]
+    },
+    "lcpMs": {
+      "min": 396,
+      "median": 408,
+      "max": 460,
+      "values": [
+        460,
+        408,
+        396
+      ]
+    },
+    "tbtMs": {
+      "min": 0,
+      "median": 0,
+      "max": 0,
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "cls": {
+      "min": 0,
+      "median": 0,
+      "max": 0,
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "longTasksCount": {
+      "min": 0,
+      "median": 0,
+      "max": 0,
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "maxLongTaskMs": {
+      "min": 0,
+      "median": 0,
+      "max": 0,
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "totalTransferKB": 571.9,
+    "requestsCount": 27,
+    "jsTransferKB": 232.9,
+    "jsCount": 11,
+    "cssTransferKB": 17.8,
+    "cssCount": 1,
+    "fontTransferKB": 201.9,
+    "fontCount": 6,
+    "htmlTransferKB": 27.7,
+    "lcpTags": [
+      "IMG"
+    ],
+    "lcpUrls": [
+      "http://127.0.0.1:3161/_next/image?url=%2Fimages%2Fburger-stage-new-poster.webp&w=750&q=75"
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedNet": []
+  },
+  "homeJsCoverage": {
+    "totalRawKB": 744.7,
+    "unusedRawKB": 400.6,
+    "unusedPct": 53.8,
+    "topScripts": [
+      {
+        "file": "0yyh_w5anu0ik.js",
+        "totalKB": 224,
+        "unusedKB": 137.8,
+        "unusedPct": 61.5
+      },
+      {
+        "file": "16udrq_7no37v.js",
+        "totalKB": 184.4,
+        "unusedKB": 96.5,
+        "unusedPct": 52.3
+      },
+      {
+        "file": "29im9a_q_u_l3.js",
+        "totalKB": 167.5,
+        "unusedKB": 90.7,
+        "unusedPct": 54.1
+      },
+      {
+        "file": "0g872_6n-av-q.js",
+        "totalKB": 22,
+        "unusedKB": 21.9,
+        "unusedPct": 99.3
+      },
+      {
+        "file": "3x-_0g4zqnc97.js",
+        "totalKB": 28.8,
+        "unusedKB": 14,
+        "unusedPct": 48.6
+      },
+      {
+        "file": "0if3qk515n3tj.js",
+        "totalKB": 28.5,
+        "unusedKB": 14,
+        "unusedPct": 49
+      },
+      {
+        "file": "2eief884u8hl2.js",
+        "totalKB": 32.5,
+        "unusedKB": 11.3,
+        "unusedPct": 34.7
+      },
+      {
+        "file": "turbopack-2lihmh2pdnr2x.js",
+        "totalKB": 10.3,
+        "unusedKB": 5.5,
+        "unusedPct": 53.5
+      }
+    ]
+  }
+}

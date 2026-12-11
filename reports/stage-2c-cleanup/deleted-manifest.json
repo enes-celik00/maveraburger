@@ -1,0 +1,473 @@
+{
+  "deletedCount": 56,
+  "deletedMediaCount": 50,
+  "deletedCodeCount": 6,
+  "sizesBefore": {
+    "projectFileCount": 183,
+    "projectBytes": 73752684,
+    "projectMB": 70.34,
+    "publicFileCount": 127,
+    "publicBytes": 71920524,
+    "publicMB": 68.59
+  },
+  "sizesAfter": {
+    "projectFileCount": 127,
+    "projectBytes": 24929591,
+    "projectMB": 23.77,
+    "publicFileCount": 77,
+    "publicBytes": 23125548,
+    "publicMB": 22.05
+  },
+  "savedBytes": 48823093,
+  "savedMB": 46.56,
+  "deletedManifest": [
+    {
+      "path": "public/images/Barbekü- burger.jpg",
+      "bytes": 2093914,
+      "kb": 2044.8,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/Barbekü- sosyete.jpg",
+      "bytes": 2131663,
+      "kb": 2081.7,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/Barbekü- tavuk -burger.jpg",
+      "bytes": 1974246,
+      "kb": 1928,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/black-burger.jpg",
+      "bytes": 32026,
+      "kb": 31.3,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/Cheddarlı- tavuk- burger.jpg",
+      "bytes": 2353922,
+      "kb": 2298.8,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/Cheeseburger.jpg",
+      "bytes": 1888136,
+      "kb": 1843.9,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/chicken-burger.jpg",
+      "bytes": 183684,
+      "kb": 179.4,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/Chili- tavuk- burger.jpg",
+      "bytes": 2011383,
+      "kb": 1964.2,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/Duble cheeseburger.jpg",
+      "bytes": 2240456,
+      "kb": 2187.9,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/Duble- cheddarlı- tavuk- burger.jpg",
+      "bytes": 2214484,
+      "kb": 2162.6,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/Duble- mavera- burger.jpg",
+      "bytes": 2236338,
+      "kb": 2183.9,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/Duble-klasik- burger.jpg",
+      "bytes": 2019219,
+      "kb": 1971.9,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/Klasik-burger.jpg",
+      "bytes": 2000104,
+      "kb": 1953.2,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/Ma'cherry.jpg",
+      "bytes": 1365131,
+      "kb": 1333.1,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/Ma'chili.jpg",
+      "bytes": 1288352,
+      "kb": 1258.2,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/Mavera- burger.jpg",
+      "bytes": 2174583,
+      "kb": 2123.6,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/Mavera- tavuk- burger.jpg",
+      "bytes": 2106173,
+      "kb": 2056.8,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/mavera-burger-main.jpg",
+      "bytes": 597545,
+      "kb": 583.5,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/mavera-interior.png",
+      "bytes": 2581032,
+      "kb": 2520.5,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Kullanılmayan 2.5 MB PNG iç mekân fotoğrafı (aktif bileşen mavera-interior.webp kullanıyor)."
+    },
+    {
+      "path": "public/images/mavera-logo-old.png",
+      "bytes": 373413,
+      "kb": 364.7,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Kullanılmayan eski logo/SVG dosyası (aktifler: mavera-logo-{red,white,cream}.svg)."
+    },
+    {
+      "path": "public/images/mavera-logo.png",
+      "bytes": 1192388,
+      "kb": 1164.4,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Kullanılmayan eski logo/SVG dosyası (aktifler: mavera-logo-{red,white,cream}.svg)."
+    },
+    {
+      "path": "public/images/mavera-signature-m.svg",
+      "bytes": 6211,
+      "kb": 6.1,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Kullanılmayan eski logo/SVG dosyası (aktifler: mavera-logo-{red,white,cream}.svg)."
+    },
+    {
+      "path": "public/images/processed/mavera-logo-cream.webp",
+      "bytes": 20242,
+      "kb": 19.8,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "İlk tasarım denemelerinden kalan kullanılmayan geçici görsel / kırpılmış logo varlığı."
+    },
+    {
+      "path": "public/images/processed/mavera-logo-trimmed.png",
+      "bytes": 643621,
+      "kb": 628.5,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "İlk tasarım denemelerinden kalan kullanılmayan geçici görsel / kırpılmış logo varlığı."
+    },
+    {
+      "path": "public/images/processed/mavera-logo-trimmed.webp",
+      "bytes": 87264,
+      "kb": 85.2,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "İlk tasarım denemelerinden kalan kullanılmayan geçici görsel / kırpılmış logo varlığı."
+    },
+    {
+      "path": "public/images/processed/product-black.webp",
+      "bytes": 23340,
+      "kb": 22.8,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "İlk tasarım denemelerinden kalan kullanılmayan geçici görsel / kırpılmış logo varlığı."
+    },
+    {
+      "path": "public/images/processed/product-chicken.webp",
+      "bytes": 153718,
+      "kb": 150.1,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "İlk tasarım denemelerinden kalan kullanılmayan geçici görsel / kırpılmış logo varlığı."
+    },
+    {
+      "path": "public/images/processed/product-mavera-signature.webp",
+      "bytes": 107898,
+      "kb": 105.4,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "İlk tasarım denemelerinden kalan kullanılmayan geçici görsel / kırpılmış logo varlığı."
+    },
+    {
+      "path": "public/images/processed/products/barbeku-burger.webp",
+      "bytes": 179488,
+      "kb": 175.3,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/barbeku-sosyete.webp",
+      "bytes": 164376,
+      "kb": 160.5,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/barbeku-tavuk-burger.webp",
+      "bytes": 146604,
+      "kb": 143.2,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/cheddarli-tavuk-burger.webp",
+      "bytes": 127236,
+      "kb": 124.3,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/cheeseburger.webp",
+      "bytes": 150806,
+      "kb": 147.3,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/chili-tavuk-burger.webp",
+      "bytes": 117766,
+      "kb": 115,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/duble-cheddarli-tavuk-burger.webp",
+      "bytes": 162730,
+      "kb": 158.9,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/duble-cheeseburger.webp",
+      "bytes": 168206,
+      "kb": 164.3,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/duble-klasik-burger.webp",
+      "bytes": 160542,
+      "kb": 156.8,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/duble-mavera-burger.webp",
+      "bytes": 203338,
+      "kb": 198.6,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/klasik-burger.webp",
+      "bytes": 161110,
+      "kb": 157.3,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/ma-cherry.webp",
+      "bytes": 188806,
+      "kb": 184.4,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/ma-chili.webp",
+      "bytes": 173782,
+      "kb": 169.7,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/mavera-burger.webp",
+      "bytes": 208548,
+      "kb": 203.7,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/mavera-tavuk-burger.webp",
+      "bytes": 140132,
+      "kb": 136.8,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/tavuk-burger.webp",
+      "bytes": 135082,
+      "kb": 131.9,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/tiftik-burger.webp",
+      "bytes": 144576,
+      "kb": 141.2,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/processed/products/truflu-burger.webp",
+      "bytes": 179914,
+      "kb": 175.7,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski dönem dönen vitrin (featured-products.ts) tarafından kullanılıyordu; yeni 14 ürünlü Accordion /optimized/ kullanıyor."
+    },
+    {
+      "path": "public/images/Tavuk- burger.jpg",
+      "bytes": 2062065,
+      "kb": 2013.7,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/Tiftik- burger.jpg",
+      "bytes": 2047526,
+      "kb": 1999.5,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/images/Trüflü -burger.jpg",
+      "bytes": 2006281,
+      "kb": 1959.3,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Geçersiz sayılan eski ürün fotoğrafı veya ilk taslak deneme görseli (yeni orijinaller /products/source/ içinde korunuyor)."
+    },
+    {
+      "path": "public/videos/mavera-burger-new-alpha-stage.mp4",
+      "bytes": 3665576,
+      "kb": 3579.7,
+      "category": "unused-media",
+      "verifiedBy": "src/ + scripts/ + config tam dosya taraması & dinamik slug/URL doğrulaması (0 aktif referans, hash eşleşmesi yok)",
+      "reason": "Eski Hero video sürümü (aktif video: mavera-burger-new-alpha-stage-Enes.mp4; yalnızca yorumda anılıyordu)."
+    },
+    {
+      "path": "src/components/sections/FeaturedProductsSection.tsx",
+      "bytes": 13082,
+      "kb": 12.8,
+      "category": "unused-code",
+      "verifiedBy": "src/app/** başlangıç noktalarından statik import grafı + barrel export taraması (ulaşılamayan dosya)",
+      "reason": "Eski carousel vitrin bileşeni; yerini MaveraImageAccordion aldı ve hiçbir sayfada import edilmiyor."
+    },
+    {
+      "path": "src/components/ui/Button.tsx",
+      "bytes": 2740,
+      "kb": 2.7,
+      "category": "unused-code",
+      "verifiedBy": "src/app/** başlangıç noktalarından statik import grafı + barrel export taraması (ulaşılamayan dosya)",
+      "reason": "Erken prototip buton bileşeni; tüm aktif sayfalarda yerel Link/button stilleri kullanılıyor (0 import)."
+    },
+    {
+      "path": "src/components/ui/RetroAccent.tsx",
+      "bytes": 1026,
+      "kb": 1,
+      "category": "unused-code",
+      "verifiedBy": "src/app/** başlangıç noktalarından statik import grafı + barrel export taraması (ulaşılamayan dosya)",
+      "reason": "Erken prototip dekoratif SVG bileşeni; 0 import."
+    },
+    {
+      "path": "src/components/ui/Section.tsx",
+      "bytes": 1240,
+      "kb": 1.2,
+      "category": "unused-code",
+      "verifiedBy": "src/app/** başlangıç noktalarından statik import grafı + barrel export taraması (ulaşılamayan dosya)",
+      "reason": "Erken prototip section sarmalayıcısı; 0 import."
+    },
+    {
+      "path": "src/components/ui/SectionHeading.tsx",
+      "bytes": 2033,
+      "kb": 2,
+      "category": "unused-code",
+      "verifiedBy": "src/app/** başlangıç noktalarından statik import grafı + barrel export taraması (ulaşılamayan dosya)",
+      "reason": "Erken prototip bölüm başlığı; tüm bölümler özel başlık yapısı kullanıyor (0 import)."
+    },
+    {
+      "path": "src/data/featured-products.ts",
+      "bytes": 6663,
+      "kb": 6.5,
+      "category": "unused-code",
+      "verifiedBy": "src/app/** başlangıç noktalarından statik import grafı + barrel export taraması (ulaşılamayan dosya)",
+      "reason": "Yalnızca silinen FeaturedProductsSection tarafından kullanılıyordu."
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "lighthouseVersion": "13.7.0",
+  "chromePath": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "chromeVersion": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "combos": {
+    "home-desktop": {
+      "runs": [
+        {
+          "run": 1,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 303,
+          "lcpMs": 474,
+          "siMs": 731,
+          "tbtMs": 0,
+          "cls": 0,
+          "maxFidMs": 42,
+          "totalBytesKB": 4073,
+          "requestsCount": 30,
+          "lcpElement": null,
+          "failingA11y": [],
+          "failingBp": [],
+          "failingSeo": [],
+          "topOpportunities": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "savingsMs": 0,
+              "savingsKB": 55
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 293,
+          "lcpMs": 459,
+          "siMs": 725,
+          "tbtMs": 0,
+          "cls": 0,
+          "maxFidMs": 48,
+          "totalBytesKB": 4073,
+          "requestsCount": 30,
+          "lcpElement": null,
+          "failingA11y": [],
+          "failingBp": [],
+          "failingSeo": [],
+          "topOpportunities": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "savingsMs": 0,
+              "savingsKB": 55
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 290,
+          "lcpMs": 455,
+          "siMs": 743,
+          "tbtMs": 0,
+          "cls": 0,
+          "maxFidMs": 45,
+          "totalBytesKB": 4073,
+          "requestsCount": 30,
+          "lcpElement": null,
+          "failingA11y": [],
+          "failingBp": [],
+          "failingSeo": [],
+          "topOpportunities": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "savingsMs": 0,
+              "savingsKB": 55
+            }
+          ]
+        }
+      ],
+      "median": {
+        "medianRunIndex": 2,
+        "perf": 100,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 293,
+        "lcpMs": 459,
+        "siMs": 731,
+        "tbtMs": 0,
+        "cls": 0,
+        "maxFidMs": 45,
+        "totalBytesKB": 4073,
+        "requestsCount": 30,
+        "lcpElement": null,
+        "failingA11y": [],
+        "failingBp": [],
+        "failingSeo": [],
+        "topOpportunities": [
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "savingsMs": 0,
+            "savingsKB": 55
+          }
+        ]
+      }
+    },
+    "home-mobile": {
+      "runs": [
+        {
+          "run": 1,
+          "perf": 91,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1064,
+          "lcpMs": 1971,
+          "siMs": 2660,
+          "tbtMs": 344,
+          "cls": 0,
+          "maxFidMs": 187,
+          "totalBytesKB": 4088,
+          "requestsCount": 30,
+          "lcpElement": null,
+          "failingA11y": [],
+          "failingBp": [],
+          "failingSeo": [],
+          "topOpportunities": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "savingsMs": 0,
+              "savingsKB": 55
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "perf": 96,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1059,
+          "lcpMs": 1964,
+          "siMs": 2618,
+          "tbtMs": 187,
+          "cls": 0,
+          "maxFidMs": 167,
+          "totalBytesKB": 4088,
+          "requestsCount": 30,
+          "lcpElement": null,
+          "failingA11y": [],
+          "failingBp": [],
+          "failingSeo": [],
+          "topOpportunities": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "savingsMs": 0,
+              "savingsKB": 55
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "perf": 98,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1058,
+          "lcpMs": 1962,
+          "siMs": 2525,
+          "tbtMs": 113,
+          "cls": 0,
+          "maxFidMs": 169,
+          "totalBytesKB": 4088,
+          "requestsCount": 30,
+          "lcpElement": null,
+          "failingA11y": [],
+          "failingBp": [],
+          "failingSeo": [],
+          "topOpportunities": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "savingsMs": 0,
+              "savingsKB": 55
+            }
+          ]
+        }
+      ],
+      "median": {
+        "medianRunIndex": 2,
+        "perf": 96,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 1059,
+        "lcpMs": 1964,
+        "siMs": 2618,
+        "tbtMs": 187,
+        "cls": 0,
+        "maxFidMs": 169,
+        "totalBytesKB": 4088,
+        "requestsCount": 30,
+        "lcpElement": null,
+        "failingA11y": [],
+        "failingBp": [],
+        "failingSeo": [],
+        "topOpportunities": [
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "savingsMs": 0,
+            "savingsKB": 55
+          }
+        ]
+      }
+    },
+    "menu-desktop": {
+      "runs": [
+        {
+          "run": 1,
+          "perf": 100,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 251,
+          "lcpMs": 757,
+          "siMs": 251,
+          "tbtMs": 0,
+          "cls": 0,
+          "maxFidMs": 37,
+          "totalBytesKB": 491,
+          "requestsCount": 27,
+          "lcpElement": null,
+          "failingA11y": [
+            "color-contrast: Background and foreground colors do not have a sufficient contrast ratio."
+          ],
+          "failingBp": [],
+          "failingSeo": [],
+          "topOpportunities": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "savingsMs": 40,
+              "savingsKB": 77
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "perf": 100,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 251,
+          "lcpMs": 752,
+          "siMs": 251,
+          "tbtMs": 0,
+          "cls": 0,
+          "maxFidMs": 33,
+          "totalBytesKB": 491,
+          "requestsCount": 27,
+          "lcpElement": null,
+          "failingA11y": [
+            "color-contrast: Background and foreground colors do not have a sufficient contrast ratio."
+          ],
+          "failingBp": [],
+          "failingSeo": [],
+          "topOpportunities": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "savingsMs": 40,
+              "savingsKB": 77
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "perf": 100,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 247,
+          "lcpMs": 756,
+          "siMs": 247,
+          "tbtMs": 0,
+          "cls": 0,
+          "maxFidMs": 30,
+          "totalBytesKB": 491,
+          "requestsCount": 27,
+          "lcpElement": null,
+          "failingA11y": [
+            "color-contrast: Background and foreground colors do not have a sufficient contrast ratio."
+          ],
+          "failingBp": [],
+          "failingSeo": [],
+          "topOpportunities": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "savingsMs": 50,
+              "savingsKB": 77
+            }
+          ]
+        }
+      ],
+      "median": {
+        "medianRunIndex": 3,
+        "perf": 100,
+        "a11y": 96,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 251,
+        "lcpMs": 756,
+        "siMs": 251,
+        "tbtMs": 0,
+        "cls": 0,
+        "maxFidMs": 33,
+        "totalBytesKB": 491,
+        "requestsCount": 27,
+        "lcpElement": null,
+        "failingA11y": [
+          "color-contrast: Background and foreground colors do not have a sufficient contrast ratio."
+        ],
+        "failingBp": [],
+        "failingSeo": [],
+        "topOpportunities": [
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "savingsMs": 50,
+            "savingsKB": 77
+          }
+        ]
+      }
+    },
+    "menu-mobile": {
+      "runs": [
+        {
+          "run": 1,
+          "perf": 88,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 909,
+          "lcpMs": 3682,
+          "siMs": 909,
+          "tbtMs": 155,
+          "cls": 0,
+          "maxFidMs": 216,
+          "totalBytesKB": 491,
+          "requestsCount": 27,
+          "lcpElement": null,
+          "failingA11y": [
+            "color-contrast: Background and foreground colors do not have a sufficient contrast ratio."
+          ],
+          "failingBp": [],
+          "failingSeo": [],
+          "topOpportunities": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "savingsMs": 300,
+              "savingsKB": 77
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "perf": 88,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 909,
+          "lcpMs": 3832,
+          "siMs": 909,
+          "tbtMs": 103,
+          "cls": 0,
+          "maxFidMs": 139,
+          "totalBytesKB": 491,
+          "requestsCount": 27,
+          "lcpElement": null,
+          "failingA11y": [
+            "color-contrast: Background and foreground colors do not have a sufficient contrast ratio."
+          ],
+          "failingBp": [],
+          "failingSeo": [],
+          "topOpportunities": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "savingsMs": 310,
+              "savingsKB": 77
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "perf": 88,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 907,
+          "lcpMs": 3860,
+          "siMs": 907,
+          "tbtMs": 32,
+          "cls": 0,
+          "maxFidMs": 113,
+          "totalBytesKB": 491,
+          "requestsCount": 27,
+          "lcpElement": null,
+          "failingA11y": [
+            "color-contrast: Background and foreground colors do not have a sufficient contrast ratio."
+          ],
+          "failingBp": [],
+          "failingSeo": [],
+          "topOpportunities": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "savingsMs": 340,
+              "savingsKB": 77
+            }
+          ]
+        }
+      ],
+      "median": {
+        "medianRunIndex": 2,
+        "perf": 88,
+        "a11y": 96,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 909,
+        "lcpMs": 3832,
+        "siMs": 909,
+        "tbtMs": 103,
+        "cls": 0,
+        "maxFidMs": 139,
+        "totalBytesKB": 491,
+        "requestsCount": 27,
+        "lcpElement": null,
+        "failingA11y": [
+          "color-contrast: Background and foreground colors do not have a sufficient contrast ratio."
+        ],
+        "failingBp": [],
+        "failingSeo": [],
+        "topOpportunities": [
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "savingsMs": 310,
+            "savingsKB": 77
+          }
+        ]
+      }
+    }
+  }
+}

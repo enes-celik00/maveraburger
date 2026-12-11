@@ -1,0 +1,193 @@
+{
+  "devVsProd": {
+    "dev": {
+      "error": "Error: Timed out waiting for http://127.0.0.1:3131/",
+      "devLogSample": "▲ Next.js 16.5.0 (Turbopack)\n- Local:         http://localhost:3131\n- Network:       http://192.168.1.148:3131\n✓ Ready in 379ms\n⚠ `experimental.turbopackPluginRuntimeStrategy = 'forceWorkerThreads'` is enabled, bypassing protection against a known potential crash in Node.js >=24.13.1.\nA Node.js worker-thread teardown bug can abort the process when a native addon, such as fsevents, has a live Node-API threadsafe function as a worker exits.\nSee https://github.com/nodejs/node/issues/65100.\n✓ Running next.config.ts took 55ms\n⨯ Another next dev server is already running.\n\n- Local:        http://localhost:3000\n- PID:          5336\n- Dir:          C:\\Users\\clken\\OneDrive\\Desktop\\Mavera\n- Log:          .next\\dev\\logs\\next-development.log\n\nYou can access the existing server at http://localhost:3000"
+    },
+    "prod": {
+      "coldHomeMs": 15,
+      "warmHomeMs": 11,
+      "coldMenuMs": 9,
+      "htmlKB": 311.5
+    }
+  },
+  "consoleAndNetwork": {
+    "homeDesktop": {
+      "failedReqs": [],
+      "runtimeExceptions": [],
+      "consoleMsgs": []
+    },
+    "homeMobile": {
+      "mobNavOpen": true,
+      "aboutImgCheck": {
+        "src": "/_next/image?url=%2Fimages%2Fmavera-interior.webp&w=3840&q=75",
+        "complete": true,
+        "naturalWidth": 358,
+        "computedOpacity": "1"
+      },
+      "mobTrackScroll": {
+        "scrollWidth": 924,
+        "clientWidth": 358,
+        "scrollLeftAfterSet": 240
+      },
+      "mobAccOpen3": {
+        "openCount": 1
+      },
+      "failedRequests": [],
+      "errorCount": 0
+    }
+  },
+  "accordionAudit": {
+    "initialNetwork": {
+      "totalRequests": 28,
+      "totalKB": 4040.7,
+      "jsKB": 234.8,
+      "cssKB": 13.5,
+      "videoKB": 3494.3,
+      "thumbsAtTop": 0,
+      "fullAtTop": 0
+    },
+    "afterScrollNetwork": {
+      "heroVideoPausedOffscreen": true,
+      "thumbsDownloaded": 14,
+      "thumbsKB": 339.4,
+      "fullDownloadedClosed": 0,
+      "nextImageEndpointCalls": 16,
+      "visibleClosedImgsLoaded": 14
+    },
+    "domImgStats": {
+      "totalImgsInAccordionDOM": 28,
+      "desktopImgs": 14,
+      "mobileImgs": 14
+    }
+  },
+  "heroAudit": {
+    "heroStateTop": {
+      "hasVideo": true,
+      "hasCanvas": true,
+      "readyState": 4,
+      "paused": false,
+      "fallbackActive": false,
+      "pauseAriaPressed": "false"
+    },
+    "heroPausedByUser": {
+      "paused": true,
+      "ariaPressed": "true"
+    },
+    "heroVideoPausedOffscreen": true
+  },
+  "responsiveHome": [
+    {
+      "width": 320,
+      "overflowX": false,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "headerHeight": 81
+    },
+    {
+      "width": 375,
+      "overflowX": false,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "headerHeight": 81
+    },
+    {
+      "width": 390,
+      "overflowX": false,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "headerHeight": 81
+    },
+    {
+      "width": 430,
+      "overflowX": false,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "headerHeight": 81
+    },
+    {
+      "width": 768,
+      "overflowX": false,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "headerHeight": 85
+    },
+    {
+      "width": 1024,
+      "overflowX": false,
+      "scrollWidth": 1009,
+      "clientWidth": 1009,
+      "headerHeight": 85
+    },
+    {
+      "width": 1440,
+      "overflowX": false,
+      "scrollWidth": 1425,
+      "clientWidth": 1425,
+      "headerHeight": 85
+    },
+    {
+      "width": 1920,
+      "overflowX": false,
+      "scrollWidth": 1905,
+      "clientWidth": 1905,
+      "headerHeight": 85
+    }
+  ],
+  "responsiveMenu": [
+    {
+      "width": 320,
+      "overflowX": false,
+      "scrollWidth": 320,
+      "clientWidth": 320
+    },
+    {
+      "width": 375,
+      "overflowX": false,
+      "scrollWidth": 375,
+      "clientWidth": 375
+    },
+    {
+      "width": 390,
+      "overflowX": false,
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    {
+      "width": 430,
+      "overflowX": false,
+      "scrollWidth": 430,
+      "clientWidth": 430
+    },
+    {
+      "width": 768,
+      "overflowX": false,
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    {
+      "width": 1024,
+      "overflowX": false,
+      "scrollWidth": 1009,
+      "clientWidth": 1009
+    },
+    {
+      "width": 1440,
+      "overflowX": false,
+      "scrollWidth": 1425,
+      "clientWidth": 1425
+    },
+    {
+      "width": 1920,
+      "overflowX": false,
+      "scrollWidth": 1905,
+      "clientWidth": 1905
+    }
+  ],
+  "menuFunctionality": {
+    "catButtonCount": 8,
+    "initialRenderedRows": 48,
+    "categoriesVisibleAfterFilterClick": 1
+  },
+  "linksAudit": {}
+}

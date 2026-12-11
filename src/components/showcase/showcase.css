@@ -1,0 +1,8 @@
+.showcase-scroll-track {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.showcase-scroll-track::-webkit-scrollbar {
+  display: none;
+}

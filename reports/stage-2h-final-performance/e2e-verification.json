@@ -1,0 +1,148 @@
+{
+  "menuDesktopE2E": {
+    "menuDataCheck": {
+      "itemsCount": 44,
+      "firstItem": {
+        "price": "Hamburger ve tavuk burger çeşitleri patates kızartması ile servis edilir."
+      },
+      "lastItem": {
+        "name": "Acı Sos",
+        "price": "₺30"
+      },
+      "upgrades": [
+        "+₺150",
+        "+₺260"
+      ],
+      "sigW": 32.563201904296875,
+      "sigH": 23.662353515625,
+      "overflowX": false,
+      "buttonLabels": [
+        "Tümü41",
+        "Hamburger10",
+        "Tavuk Burger5",
+        "Tavuk Kase3",
+        "Atıştırmalık7",
+        "Ekstralar3",
+        "İçecek7",
+        "Sos6"
+      ]
+    },
+    "filterSteps": [
+      {
+        "label": "Tümü41",
+        "count": 44
+      },
+      {
+        "label": "Hamburger10",
+        "count": 13
+      },
+      {
+        "label": "Tavuk Burger5",
+        "count": 8
+      },
+      {
+        "label": "Tavuk Kase3",
+        "count": 6
+      },
+      {
+        "label": "Atıştırmalık7",
+        "count": 10
+      },
+      {
+        "label": "Ekstralar3",
+        "count": 6
+      },
+      {
+        "label": "İçecek7",
+        "count": 10
+      },
+      {
+        "label": "Sos6",
+        "count": 9
+      }
+    ],
+    "footerCheck": {
+      "watermarkW": 628.1951904296875,
+      "watermarkH": 456.4840087890625,
+      "footerLogoComplete": true,
+      "footerLogoNaturalW": 204,
+      "linksCount": 10,
+      "hasTel": true,
+      "hasWa": true,
+      "hasMaps": true,
+      "hasIg": true
+    },
+    "orderWidgetCheck": {
+      "opened": true,
+      "waLink": "https://wa.me/905386881135?text=Merhaba%2C%20sipari%C5%9F%20vermek%20istiyorum.",
+      "telLink": "tel:+905386881135",
+      "closed": true
+    },
+    "navBackCheck": {
+      "pathname": "/",
+      "videoReadyState": 4,
+      "videoPaused": false,
+      "ct1": 0.748,
+      "ct2": 1.948,
+      "canvasOpacity": "1"
+    },
+    "errors": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedNet": []
+    }
+  },
+  "menuMobileE2E": {
+    "mobileDrawerCheck": {
+      "overflowX": false,
+      "opened": true,
+      "lockedOverflow": "hidden",
+      "drawerLinksCount": 4,
+      "dialogOpacity": "1"
+    },
+    "mobileDrawerClose": {
+      "closed": true,
+      "unlockedOverflow": ""
+    },
+    "errors": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedNet": []
+    }
+  },
+  "homeDesktopE2E": {
+    "homeHeroCheck": {
+      "videoReadyState": 4,
+      "ct1": 1.12,
+      "ct2": 2.32,
+      "mTransformChanged": true,
+      "pausedAfterClick": true,
+      "labelAfterPause": "Animasyonu devam ettir",
+      "resumedAfterClick": true
+    },
+    "accordionCheck": {
+      "panelCount": 14,
+      "initialOpen": 0,
+      "afterClickOpen": 1,
+      "secondTitle": "02Ma'chili02 · HamburgerMa'chiliHamburge"
+    },
+    "errors": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedNet": []
+    }
+  },
+  "homeMobileE2E": {
+    "homeMobileCheck": {
+      "overflowX": false,
+      "videoReadyState": 4,
+      "ct1": 1.152,
+      "ct2": 2.352
+    },
+    "errors": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedNet": []
+    }
+  }
+}

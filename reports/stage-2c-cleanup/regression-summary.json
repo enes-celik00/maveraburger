@@ -1,0 +1,38 @@
+{
+  "desktop": {
+    "desktopHero": {
+      "ct": 1.21,
+      "paused": false,
+      "readyState": 4
+    },
+    "desktopAboutImg": {
+      "complete": true,
+      "naturalWidth": 500
+    },
+    "desktopAccClosed": {
+      "panelCount": 14,
+      "openCount": 0,
+      "allThumbsLoaded": true
+    },
+    "desktopAccOpen1": "Mavera Burger",
+    "desktopMenu": {
+      "title": "Mavera Menüsü",
+      "rowsCount": 48,
+      "overflowX": false
+    },
+    "expPanelCount": 14,
+    "failedNet": [],
+    "errorCount": 0
+  },
+  "mobile": {
+    "mobileHero": {
+      "ct": 1.43,
+      "paused": false,
+      "overflowX": false
+    },
+    "mobileAccOpen5": "05. Ma'cherry",
+    "mobileMenuOverflow": false,
+    "failedNet": [],
+    "errorCount": 0
+  }
+}

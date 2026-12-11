@@ -1,0 +1,248 @@
+{
+  "mode": "after",
+  "lighthouseVersion": "13.7.0",
+  "chromePath": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "chromeVersion": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "combos": {
+    "home-desktop": {
+      "runs": [
+        {
+          "run": 1,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 302,
+          "lcpMs": 877,
+          "tbtMs": 0,
+          "cls": 0,
+          "totalBytesKB": 4073,
+          "requestsCount": 30,
+          "jsTransferKB": 236
+        },
+        {
+          "run": 2,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 292,
+          "lcpMs": 458,
+          "tbtMs": 0,
+          "cls": 0,
+          "totalBytesKB": 4073,
+          "requestsCount": 30,
+          "jsTransferKB": 236
+        },
+        {
+          "run": 3,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 288,
+          "lcpMs": 837,
+          "tbtMs": 0,
+          "cls": 0,
+          "totalBytesKB": 4073,
+          "requestsCount": 30,
+          "jsTransferKB": 236
+        }
+      ],
+      "median": {
+        "medianRunIndex": 3,
+        "perf": 99,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 292,
+        "lcpMs": 837,
+        "tbtMs": 0,
+        "cls": 0,
+        "totalBytesKB": 4073,
+        "requestsCount": 30,
+        "jsTransferKB": 236
+      }
+    },
+    "home-mobile": {
+      "runs": [
+        {
+          "run": 1,
+          "perf": 83,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1061,
+          "lcpMs": 4134,
+          "tbtMs": 209,
+          "cls": 0,
+          "totalBytesKB": 4088,
+          "requestsCount": 30,
+          "jsTransferKB": 236
+        },
+        {
+          "run": 2,
+          "perf": 93,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1060,
+          "lcpMs": 1965,
+          "tbtMs": 286,
+          "cls": 0,
+          "totalBytesKB": 4088,
+          "requestsCount": 30,
+          "jsTransferKB": 236
+        },
+        {
+          "run": 3,
+          "perf": 78,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1059,
+          "lcpMs": 4131,
+          "tbtMs": 360,
+          "cls": 0,
+          "totalBytesKB": 4088,
+          "requestsCount": 30,
+          "jsTransferKB": 236
+        }
+      ],
+      "median": {
+        "medianRunIndex": 1,
+        "perf": 83,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 1060,
+        "lcpMs": 4131,
+        "tbtMs": 286,
+        "cls": 0,
+        "totalBytesKB": 4088,
+        "requestsCount": 30,
+        "jsTransferKB": 236
+      }
+    },
+    "menu-desktop": {
+      "runs": [
+        {
+          "run": 1,
+          "perf": 100,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 247,
+          "lcpMs": 746,
+          "tbtMs": 0,
+          "cls": 0,
+          "totalBytesKB": 491,
+          "requestsCount": 27,
+          "jsTransferKB": 236
+        },
+        {
+          "run": 2,
+          "perf": 100,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 250,
+          "lcpMs": 750,
+          "tbtMs": 0,
+          "cls": 0,
+          "totalBytesKB": 491,
+          "requestsCount": 27,
+          "jsTransferKB": 236
+        },
+        {
+          "run": 3,
+          "perf": 100,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 247,
+          "lcpMs": 746,
+          "tbtMs": 0,
+          "cls": 0,
+          "totalBytesKB": 491,
+          "requestsCount": 27,
+          "jsTransferKB": 236
+        }
+      ],
+      "median": {
+        "medianRunIndex": 1,
+        "perf": 100,
+        "a11y": 96,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 247,
+        "lcpMs": 746,
+        "tbtMs": 0,
+        "cls": 0,
+        "totalBytesKB": 491,
+        "requestsCount": 27,
+        "jsTransferKB": 236
+      }
+    },
+    "menu-mobile": {
+      "runs": [
+        {
+          "run": 1,
+          "perf": 88,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 907,
+          "lcpMs": 3868,
+          "tbtMs": 36,
+          "cls": 0,
+          "totalBytesKB": 491,
+          "requestsCount": 27,
+          "jsTransferKB": 236
+        },
+        {
+          "run": 2,
+          "perf": 88,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 907,
+          "lcpMs": 3857,
+          "tbtMs": 28,
+          "cls": 0,
+          "totalBytesKB": 491,
+          "requestsCount": 27,
+          "jsTransferKB": 236
+        },
+        {
+          "run": 3,
+          "perf": 88,
+          "a11y": 96,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 907,
+          "lcpMs": 3860,
+          "tbtMs": 37,
+          "cls": 0,
+          "totalBytesKB": 491,
+          "requestsCount": 27,
+          "jsTransferKB": 236
+        }
+      ],
+      "median": {
+        "medianRunIndex": 3,
+        "perf": 88,
+        "a11y": 96,
+        "bp": 100,
+        "seo": 100,
+        "fcpMs": 907,
+        "lcpMs": 3860,
+        "tbtMs": 36,
+        "cls": 0,
+        "totalBytesKB": 491,
+        "requestsCount": 27,
+        "jsTransferKB": 236
+      }
+    }
+  }
+}

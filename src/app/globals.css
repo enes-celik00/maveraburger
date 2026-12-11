@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+:root {
+  /* Official Mavera Editorial Restaurant Palette */
+  --mavera-red: #641f2b;
+  --mavera-red-hover: #521822;
+  --mavera-red-deep: #43131c;
+  --mavera-cream: #f4ebdd;
+  --mavera-coffee: #3a2418;
+  --mavera-mustard: #c89a2b;
+
+  /* Supporting cream tints */
+  --mavera-cream-warm: #e6dccd;
+  --mavera-cream-deep: #eadcc6;
+
+  /* Semantic Surfaces & Ink */
+  --surface-brand: var(--mavera-red);
+  --surface-light: var(--mavera-cream);
+  --surface-dark: var(--mavera-coffee);
+  --surface-accent: var(--mavera-mustard);
+  --ink-dark: var(--mavera-coffee);
+  --ink-light: var(--mavera-cream);
+
+  /* Unified Editorial Layout Tokens */
+  --container-max: 80rem;
+  --header-height: 5rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-pill: 9999px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --header-height: 5.25rem;
+  }
+}
+
+@theme inline {
+  --color-mavera-red: var(--mavera-red);
+  --color-mavera-red-hover: var(--mavera-red-hover);
+  --color-mavera-red-deep: var(--mavera-red-deep);
+  --color-mavera-cream: var(--mavera-cream);
+  --color-mavera-cream-warm: var(--mavera-cream-warm);
+  --color-mavera-coffee: var(--mavera-coffee);
+  --color-mavera-mustard: var(--mavera-mustard);
+  --color-mavera-cream-deep: var(--mavera-cream-deep);
+
+  --color-surface-brand: var(--surface-brand);
+  --color-surface-light: var(--surface-light);
+  --color-surface-dark: var(--surface-dark);
+  --color-surface-accent: var(--surface-accent);
+  --color-ink-dark: var(--ink-dark);
+  --color-ink-light: var(--ink-light);
+
+  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-pecita: var(--font-pecita), var(--font-montserrat), cursive, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  background-color: var(--mavera-red);
+  color: var(--mavera-cream);
+}
+
+body {
+  min-height: 100%;
+  overflow-x: clip;
+  background-color: var(--mavera-cream);
+  color: var(--mavera-coffee);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Subtle archival paper grain texture */
+.bg-paper-grain {
+  background-image: url("data:image/png;base64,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");
+}
+
+/* Yellow / Mustard accent text uses Pecita handwritten script while preserving Montserrat everywhere else */
+.text-mavera-mustard:not(svg),
+.text-mavera-mustard\/90:not(svg) {
+  font-family: var(--font-pecita), var(--font-montserrat), cursive, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.015em;
+}
+
+/* Connected cursive Pecita reads cleanly in natural mixed-case instead of wide-tracked all-caps */
+.text-mavera-mustard.uppercase:not(svg) {
+  text-transform: none;
+  letter-spacing: 0.02em;
+  font-size: 0.9375rem;
+  line-height: 1.3;
+}
+
+/* Editorial Typography Scale (Montserrat) */
+.text-display {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 4.8vw, 4.1rem);
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+}
+
+.text-subtitle {
+  font-family: var(--font-sans);
+  font-size: clamp(1rem, 1.35vw, 1.15rem);
+  line-height: 1.55;
+  font-weight: 400;
+}
+
+:focus-visible {
+  outline: 2px solid var(--mavera-mustard);
+  outline-offset: 3px;
+}
+
+::selection {
+  background-color: var(--mavera-mustard);
+  color: var(--mavera-coffee);
+}
+
+.showcase-scroll-track {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.showcase-scroll-track::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes mavera-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
